@@ -9,7 +9,6 @@ This repository contains the code and datasets for our paper on evidence-grounde
 ├── politifact_scraping.py          # PolitiFact data scraping script
 ├── evidence_collection.py          # Evidence Preparation Module
 ├── fact_check_verdicts.py          # Decision-Making Module
-├── compute_metrics.py              # Evaluation metrics
 ├── datasets/
 │   ├── FinPoli_2168.csv
 │   ├── FinFact_240.csv
