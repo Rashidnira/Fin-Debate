@@ -8,8 +8,8 @@ and confusion matrices for all experiments. Exports summary CSV.
 Input CSV must have columns: ground_truth, zero_shot, bm25_rag, faiss_rag, delphi, full_pipeline
 
 Usage:
-    python compute_metrics.py --input data/all_verdicts_300.csv
-    python compute_metrics.py --input data/all_verdicts_300.csv --output-dir results/
+    python compute_metrics.py --input verdicts.csv
+    python compute_metrics.py --input verdicts.csv --output-dir results/
 
 Requirements: pip install pandas scikit-learn tabulate
 """

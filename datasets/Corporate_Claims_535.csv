@@ -1,0 +1,536 @@
+﻿claim_id,date,claim,ground_truth,source_link
+1,2009-10-11,Memo from a McDonald's director advocates making a policy of omitting items from customers' drive-through orders.,FALSE,https://www.snopes.com/fact-check/mcmemo/
+2,2012-01-24,A McDonald's outlet implementated of a $1.50 surcharge on African-American customers to cover robbery insurance.,FALSE,https://www.snopes.com/fact-check/self-insured/
+3,2012-02-11,A McDonald's advertisement described petting pit bulls as a 'risky' behavior?,TRUE,https://www.snopes.com/fact-check/chicken-mcbites/
+4,2012-02-20,Article details energy costs associated with operating the Chevy Volt.,FALSE,https://www.snopes.com/fact-check/chevy-revolt/
+5,2012-03-18,Products from Pepsi and other major food producers are 'manufactured using the tissue of aborted human babies.',FALSE,https://www.snopes.com/fact-check/senomyx-flavor-additive/
+6,2012-03-22,Graphic shows errors in a Fox News report about the killing of three French soldiers in Toulouse?,FALSE,https://www.snopes.com/fact-check/toolooz/
+7,2012-04-25,"“Bank of America could create 878,300 jobs with benefits if they spent their 2010 bonuses on job creation.”",FALSE,https://www.politifact.com/factchecks/2012/apr/25/facebook-posts/facebook-post-says-bank-america-bonuses-are-big-en/
+8,2012-05-11,"Hackers are seizing control of Facebook accounts to post insulting, hurtful, and offensive messages on the walls of friends.",FALSE,https://www.snopes.com/fact-check/facebook-hack-hurt-offend/
+9,1999-09-15,Does ordinary use of Febreze pose a general danger to household pets?,FALSE,https://www.snopes.com/fact-check/hanging-in-the-febreze/
+10,2012-06-14,Monsanto-developed corn contains toxins that protect against insects and are harmful to humans?,FALSE,https://www.snopes.com/fact-check/monsanto-corn/
+11,2012-07-21,"Is Fame, Lady Gaga's perfume, made with blood and semen?",FALSE,https://www.snopes.com/fact-check/the-not-so-sweet-smell-of-success/
+12,2000-01-13,Do the Mormons own the Coca-Cola Company?,FALSE,https://www.snopes.com/fact-check/lds-sense/
+13,2012-09-28,Are your Facebook private inbox messages now visible for all to see?,FALSE,https://www.snopes.com/fact-check/facebook-private-messages/
+14,2012-10-01,"In June 2012, were 79% of General Motors' sales made to the federal government?",FALSE,https://www.snopes.com/fact-check/purchasing-agreement/
+15,2012-10-18,The Fox News Channel has been banned in Canada because they report false information,FALSE,https://www.snopes.com/fact-check/canadian-fox/
+16,2012-10-25,Says GM used taxpayer dollars to prop up operations in China.,FALSE,https://www.politifact.com/factchecks/2012/oct/25/let-freedom-ring/claims-gm-used-bailout-money-boost-china-operation/
+17,2012-12-27,"Facebook ""pirates"" perpetrate scams by setting up look-alike Facebook accounts that copy other users' profiles.",FALSE,https://www.snopes.com/fact-check/facebook-pirates/
+18,2011-12-16,The Facebook applications 'My Birthday Calendar' and 'Holiday Card List' harbor malicious information-stealing programs?,FALSE,https://www.snopes.com/fact-check/my-birthday-calendar/
+19,2013-04-01,YouTube is shutting down and will no longer be accepting video submissions?,FALSE,https://www.snopes.com/fact-check/boob-youtube/
+20,2013-04-23,Can you claim a share of a class action settlement from PayPal?,TRUE,https://www.snopes.com/fact-check/paypal-class-action-lawsuit/
+21,2002-03-27,Will Yahoo! begin charging for its previously-free pop e-mail service in April?,TRUE,https://www.snopes.com/fact-check/yahoo-mail/
+22,2001-01-28,Is McDonald's donating money to injured Palestinians?,FALSE,https://www.snopes.com/fact-check/burger-boycott/
+23,2000-05-10,"Is Ontario's Consumer Minister looking to get the popular Molson commercial, Joe's Rant, taken off the airwaves?",FALSE,https://www.snopes.com/fact-check/molson-canadian-commercial/
+24,2013-04-26,Will Facebook be closing down for good on 15 May 2013?,FALSE,https://www.snopes.com/fact-check/facebook-closure/
+25,2013-05-20,Do 'No tears' baby shampoos work because they include anesthetics such as novocaine?,FALSE,https://www.snopes.com/fact-check/the-caine-mutiny/
+26,2005-03-24,A Wendy's customer found a human finger in her bowl of chili.,FALSE,https://www.snopes.com/fact-check/finger-food/
+27,2013-06-17,A risqué shadow was sneaked into a scene from Toy Story 3.,FALSE,https://www.snopes.com/fact-check/toy-story-3-hidden/
+29,2002-11-22,Did Continental Airlines CEO Gordon Bethune throw a passenger off an airplane for being rude to a flight attendant?,FALSE,https://www.snopes.com/fact-check/continental-divide/
+30,2013-07-27,Pampers Dry Max diapers commonly cause severe diaper rash and chemical burns on infants.,FALSE,https://www.snopes.com/fact-check/rash-decision-3/
+31,2013-05-21,Does Delta Air Lines prohibit Jewish passengers and Bibles on all their flights due to an alliance with Saudi Arabian Airlines?,FALSE,https://www.snopes.com/fact-check/religious-service/
+32,2013-08-12,Image shows an AT&T telephone bill with a 'Lawful Interception Recovery Fee' to cover government wiretaps?,FALSE,https://www.snopes.com/fact-check/lawful-interception-recovery-fee/
+33,2013-02-28,Photograph shows a spider discovered inside an Oreo cookie?,FALSE,https://www.snopes.com/fact-check/insider-spider/
+34,2005-06-11,Do diet colas contain more calories than stated?,FALSE,https://www.snopes.com/fact-check/diet-riot/
+35,2013-09-04,CVS pharmacy had an issue with an employee wearing ties bearing religious symbolism at one of their Virginia outlets?,TRUE,https://www.snopes.com/fact-check/cvs/
+36,2013-10-02,Will the Apple iPhone 5s share user fingerprint data with the FBI and the NSA?,FALSE,https://www.snopes.com/fact-check/finger-feud/
+37,2013-03-14,Facebook's 'Graph App' makes your private Facebook content visible to strangers.,FALSE,https://www.snopes.com/fact-check/facebook-graph-app-privacy/
+38,2013-10-15,"Facebook is removing photographs of military amputees from their network, deeming them ""offensive.""",FALSE,https://www.snopes.com/fact-check/facebook-removing-amputee-photos/
+39,2012-06-04,Facebook is 'deleting all privacy settings' and 'getting rid of its privacy policy.',FALSE,https://www.snopes.com/fact-check/facebook-privacy-removal/
+40,2013-10-24,Did Fox News host Megyn Kelly once refer to Native Americans as 'illegal immigrants'?,FALSE,https://www.snopes.com/fact-check/megyn-kelly-essentially/
+41,2004-04-02,Did a student die from drinking too many Cokes?,FALSE,https://www.snopes.com/fact-check/cosub2sub-fast-2-furious/
+42,2013-10-31,Facebook is barring users from posting images of nativity scenes.,FALSE,https://www.snopes.com/fact-check/nativity-seen/
+43,2014-01-23,Phillip Morris has announced the introduction of Marlboro M brand marijuana cigarettes.,FALSE,https://www.snopes.com/fact-check/marlboro-marijuana-cigarettes/
+44,2001-03-04,The cause of swelling in a girl's jaw is determined to be cockroach eggs she ingested from eating a Taco Bell taco or licking envelopes.,FALSE,https://www.snopes.com/fact-check/cockroach-eggs/
+45,2014-02-27,"Gun “marketplaces” on Facebook mean “ANYONE can broker a deal on a gun online, meet the seller in a parking lot somewhere, and walk away with a weapon.”",TRUE,https://www.politifact.com/factchecks/2014/feb/27/moms-demand-action-gun-sense-america/can-anyone-broker-gun-deal-facebook-and-walk-away-/
+46,2003-07-21,Have Tampax Pearl brand tampons been linked to an outbreak of toxic shock syndrome?,FALSE,https://www.snopes.com/fact-check/tampax-pearl/
+47,2014-03-10,Facebook will be banning all posts expressing religious beliefs.,FALSE,https://www.snopes.com/fact-check/facebook-39no-religion39-campaign/
+48,2014-03-10,"As of 30 March 2014, will Facebook be requiring that all account holders provide a photocopy of their personal ID?",FALSE,https://www.snopes.com/fact-check/facebook-id/
+50,2013-12-31,Is the Red Lobster chain about to close its doors and go out of business for good?,FALSE,https://www.snopes.com/fact-check/red-lobster-closing/
+51,2014-05-28,"The Facebook 'Identify TV and Music' app spies on users by listening to and recording sounds through their phones, and uses ambient conversation to tailor advertising.",FALSE,https://www.snopes.com/fact-check/facebook-listens/
+52,2014-06-09,Account describes entrepreneur Sam Walton's efforts to evade paying his employees minimum wage.,TRUE,https://www.snopes.com/fact-check/wage-and-means/
+53,2014-06-26,Video shows the deleterious results of using Head & Shoulders shampoo.,FALSE,https://www.snopes.com/fact-check/false-head-and-shoulders-video/
+54,2014-07-01,"A photograph shows boxes of Tyson ""[inverted] boneless pork rectums.""",TRUE,https://www.snopes.com/fact-check/pig-in-a-poke/
+56,2012-01-04,"A veterinary pathologist testified that being immersed in a can of Mountain Dew would turn a mouse into a ""jelly-like"" substance.",TRUE,https://www.snopes.com/fact-check/mountain-ewww/
+57,2014-08-03,Google Earth is conducting a vote over whether to identify Israel or Palestine on its maps.,FALSE,https://www.snopes.com/fact-check/get-out-the-vote-2/
+58,2014-08-19,Is Ralph Lauren clothiers offering 'nigger brown' shirts for sale?,FALSE,https://www.snopes.com/fact-check/brown-shirts/
+59,2003-01-02,Was Charles Shaw wine sold so cheaply because airlines could no longer use corkscrews after 9/11?,FALSE,https://www.snopes.com/fact-check/cheap-swills/
+60,2014-08-26,"Starbucks' Pumpkin Spice Latte contains numerous toxins, and the coffee giant is hiding the drink's ingredient list.",FALSE,https://www.snopes.com/fact-check/pumpkin-perfidy/
+61,2014-09-03,"“McDonald’s hamburgers are only 15 percent ‘real beef.’ The other 85 percent is meat filler cleansed with ammonia, which causes stomach and intestinal cancer.”",FALSE,https://www.politifact.com/factchecks/2014/sep/03/facebook-posts/blogger-claims-mcdonalds-burgers-are-made-85-perce/
+62,2014-09-10,"“Fox admits they lie” and, under the First Amendment, “have the right to lie or deliberately distort news reports on public airwaves.”",FALSE,https://www.politifact.com/factchecks/2014/sep/10/facebook-posts/facebook-post-claims-fox-admits-they-lie-have-righ/
+63,2014-09-23,Are iPhone 6s infected with Ebola?,FALSE,https://www.snopes.com/fact-check/ibola/
+64,2014-09-30,"Has KFC banned hand wipes because they contain alcohol, which may offend Muslim customers?",FALSE,https://www.snopes.com/fact-check/hand-gripes/
+66,2014-11-04,Have three Doritos factory workers tested positive for Ebola?,FALSE,https://www.snopes.com/fact-check/nacho-cheebola/
+67,2014-11-10,One Million Moms petition says there are curse words in Disney's Doc McStuffins.,FALSE,https://www.snopes.com/fact-check/shock-mcstuffins/
+68,2014-11-13,Is Disney producing a full-length animated film featuring two gay princes?,FALSE,https://www.snopes.com/fact-check/disneys-princes/
+69,2014-11-20,Is giant retailer Walmart selling caskets and urns?,TRUE,https://www.snopes.com/fact-check/killer-deal/
+70,2014-11-21,“Fox News uses photo of a married couple promoting ‘traditional marriage’ and the photo is actually of a same-sex couple.”,TRUE,https://www.politifact.com/factchecks/2014/nov/21/facebook-posts/facebook-meme-fox-news-topped-same-sex-marriage-ar/
+72,2014-12-06,Will McDonald's stop serving overweight customers beginning in 2015?,FALSE,https://www.snopes.com/fact-check/mcskinny/
+73,2014-12-29,Did Chipotle workers in Brooklyn refuse service to eight uniformed NYPD officers?,FALSE,https://www.snopes.com/fact-check/taco-blue-fray/
+74,2014-11-25,Is Budweiser ditching their famous Clydesdale ads in order to appeal to young beer drinkers?,FALSE,https://www.snopes.com/fact-check/dont-spare-the-horses/
+75,2014-12-09,"Facebook has announced they will begin turning over user data to the FBI, CIA, and NSA.",FALSE,https://www.snopes.com/fact-check/two-facedbook/
+76,2015-01-06,Fox News mistakenly used a photo of Stephen A. Smith during their tribute to Stuart Scott.,FALSE,https://www.snopes.com/fact-check/smith-and-lesson/
+77,2015-01-14,Customers have been complaining about finding cocaine inside their Capri Sun drinks.,FALSE,https://www.snopes.com/fact-check/capri-cocaine/
+78,2015-01-15,Chipotle has stopped offering pork at their restaurants to appease Muslim customers.,FALSE,https://www.snopes.com/fact-check/pulled-pork/
+79,2015-01-22,Eos brand lip balm can grow black or green mold under some conditions.,TRUE,https://www.snopes.com/fact-check/lip-moss/
+80,2011-02-27,"Facebook be closed for maintenance on Feb. 29, 30, and 31.",FALSE,https://www.snopes.com/fact-check/month-end-closeout/
+81,2015-01-07,"Fashion CEO Michael Kors said he is tired of ""pretending to like blacks.""",FALSE,https://www.snopes.com/fact-check/race-kors/
+82,2015-02-17,A UK Krispy Kreme outlet created a promotion called 'KKK Wednesday.',TRUE,https://www.snopes.com/fact-check/ku-klux-kruller/
+83,2014-11-13,Has Walmart agreed to start selling halal meat?,TRUE,https://www.snopes.com/fact-check/halal-mart/
+84,2015-02-19,A review of Facebook Active Sessions will reveal unauthorized users currently accessing one's Facebook account.,FALSE,https://www.snopes.com/fact-check/facebook-active-sessions/
+85,2015-02-25,Substituting Diet Coke for regular Coca-Cola in a popular ham recipe can cause an explosion.,FALSE,https://www.snopes.com/fact-check/spiral-sliced-blam/
+86,2015-03-01,Instagram has banned posting of the phrase 'I am a born again follower of Jesus.',FALSE,https://www.snopes.com/fact-check/instagod/
+87,2015-03-02,A photograph depicts a sign at Target informing customers purchasing pork or alcohol to choose another lane to accommodate Muslim employees.,FALSE,https://www.snopes.com/fact-check/targets-sharia-compliant-lanes/
+88,2015-03-05,KFC has obtained a license to start selling marijuana in their Colorado restaurants.,FALSE,https://www.snopes.com/fact-check/kentucky-fried-chronic/
+89,2015-03-05,Korean McDonald's locations sell a burger made from dog meat.,FALSE,https://www.snopes.com/fact-check/quarter-pounder-with-fleas/
+90,2015-03-07,12-year-old CJ Pearson was suspended from Facebook because he criticized President Obama.,FALSE,https://www.snopes.com/fact-check/cj-pearson/
+91,2015-03-10,Facebook is deleting likes generated by now-inactive accounts.,TRUE,https://www.snopes.com/fact-check/facebook-deleting-inactive-likes/
+93,2015-03-17,Facebook Censored Obama Critics,FALSE,https://www.truthorfiction.com/facebook-censored-obama-critics/
+94,2015-03-17,"Muslim Owner of Texaco In Bogalusa, LA Refuses to Serve Member of Military",FALSE,https://www.truthorfiction.com/bogalusa-texaco/
+96,2015-03-17,Facebook Was Created by the CIA for Intelligence Gathering,FALSE,https://www.truthorfiction.com/facebook-cia-tool/
+97,2015-03-17,Target Stores Won't Fund Veterans Projects,FALSE,https://www.truthorfiction.com/target-viet/
+98,2015-03-17,Heather Levia Said She was Fired From McDonalds After Buying Meals for Firefighters,TRUE,https://www.truthorfiction.com/heather-levia-mcdonalds/
+99,2015-03-17,McDonald’s Fries Contain Dimethylpolysiloxane,TRUE,https://www.truthorfiction.com/mcdonalds-fries-contain-dimethylpolysiloxane/
+100,2015-03-17,Boycott of Estee Lauder called by Palestinians,TRUE,https://www.truthorfiction.com/esteelauder/
+101,2015-03-17,Did Tyson Foods Replace Labor Day With a Muslim Holiday?,TRUE,https://www.truthorfiction.com/tysonlaborday/
+102,2015-03-17,A Warning that Pyrex Glass Cookware Can Explode,FALSE,https://www.truthorfiction.com/pyrex-explodes/
+103,2015-03-17,UGG Boots are Made from Sheep Skins and Wool,TRUE,https://www.truthorfiction.com/ugg-boots/
+104,2015-03-17,Class Action Suit Awarded $75 to Naked Juice Drinkers,TRUE,https://www.truthorfiction.com/naked-juice/
+105,2015-03-17,McDonald's Busted for Human Meat Fillers,FALSE,https://www.truthorfiction.com/mcdonalds-pink-slime/
+106,2015-03-17,Lemon Fresh Joy detergent kills mosquitoes,FALSE,https://www.truthorfiction.com/joy-bugs/
+107,2015-03-17,Some General Motors Car Keys Can open other cars,TRUE,https://www.truthorfiction.com/gm-keys/
+108,2015-03-17,Hershey moving to Mexico?,TRUE,https://www.truthorfiction.com/hershey/
+109,2015-03-17,Starbucks doesn't support the war in Iraq,FALSE,https://www.truthorfiction.com/starbucks-iraq/
+110,2015-03-17,"Verizon FiOS Defends Porn as a ""Tremendous Benefit To Consumers""",TRUE,https://www.truthorfiction.com/verizon-fios-porn/
+113,2015-03-17,General Mills issues apology for a CD-ROM in cereal boxes that includes the Bible,TRUE,https://www.truthorfiction.com/cheerios/
+114,2015-03-17,Hidden code in Microsoft Windows says Bill Gates is the Anti-Christ,FALSE,https://www.truthorfiction.com/billgates-hm/
+117,2015-03-17,Home Depot Is Declining Business with the U.S. Federal Government,TRUE,https://www.truthorfiction.com/homedepot-feds/
+118,2015-03-17,Bank of American offering credit cards to Illegal aliens,TRUE,https://www.truthorfiction.com/bofa-creditcards/
+120,2015-03-17,General Electric is Moving X-Ray Division to China,TRUE,https://www.truthorfiction.com/ge-x-ray-china/
+121,2015-03-17,Satanic Barista at Starbucks Upsets Catholic Customer,TRUE,https://www.truthorfiction.com/satanic-barista-at-starbucks/
+122,2015-03-17,Worms or Maggots Found in Huggies Diapers,TRUE,https://www.truthorfiction.com/huggies-worms/
+125,2015-03-17,Halliburton docks the pay of employee hostage of Iraqis?,FALSE,https://www.truthorfiction.com/halliburtion-hamill/
+127,2015-03-17,Money from Saudi Arabian McDonald's helping terrorists,FALSE,https://www.truthorfiction.com/mcdonalds/
+128,2015-03-17,Target stores have given the boot to the Salvation Army,TRUE,https://www.truthorfiction.com/redkettle/
+129,2015-03-17,Skin injury from thongs purchased at Wal-Mart,TRUE,https://www.truthorfiction.com/wal-mart-flipflops/
+130,2015-03-17,"Antifreeze in Swiffer Wet Jet Kills Pets, Children",FALSE,https://www.truthorfiction.com/swiffer-wetjet-kills-pets/
+131,2015-03-17,Executive of Procter & Gamble is a Satanist,FALSE,https://www.truthorfiction.com/procterandgamble/
+132,2015-03-17,Ford Motor Company's support of Gay and Lesbian causes,TRUE,https://www.truthorfiction.com/ford-gays/
+135,2015-03-17,Facebook to Charge Members Monthly Fees?,FALSE,https://www.truthorfiction.com/facebook-charging/
+136,2015-03-17,Boycott Oscar Mayer for not supporting the troops,FALSE,https://www.truthorfiction.com/oscar-mayer/
+137,2015-03-17,Starbucks CEO Told Christian Shareholders To Buy Stocks Elsewhere,FALSE,https://www.truthorfiction.com/starbucks-stockholders/
+139,2015-03-17,Jerry Falwell Protested Amazon.com for Selling Pedophile Book,TRUE,https://www.truthorfiction.com/falwell-amazon-protest/
+140,2015-03-17,Wal-Mart employees have to buy American flags on their own,FALSE,https://www.truthorfiction.com/walmartflag/
+141,2015-03-17,McDonalds a part of the National Gay & Lesbian Chamber of Commerce,TRUE,https://www.truthorfiction.com/mcdonalds-nglcc/
+143,2015-03-17,Stolen UPS uniforms being sold on eBay,FALSE,https://www.truthorfiction.com/ups-ebay/
+144,2015-03-17,Avoid Ultra Clorox Bleach...it's poisonous,FALSE,https://www.truthorfiction.com/ultraclorox/
+145,2015-03-17,McDonald's Shakes Are Made of Plastic,FALSE,https://www.truthorfiction.com/mcdonalds-shakes/
+146,2015-03-17,AIG Was Bailed Out Because They Insured Congressional Pensions,FALSE,https://www.truthorfiction.com/aig-bailout/
+147,2015-03-17,Netflix Customers May be Eligible to Receive a Cash Payment or Gift Card from a Settlement Involving Netflix and Wal-Mart,TRUE,https://www.truthorfiction.com/netflix-wal-mart-settlement/
+148,2015-03-17,Microsoft Patent That Requires Paying Attention to Computer Ads,TRUE,https://www.truthorfiction.com/microsoft-patent/
+150,2015-03-17,Starbucks makes rescue workers buy water for survivors of the WTC collapse,TRUE,https://www.truthorfiction.com/starbucks/
+151,2015-03-17,U.S. burger chains buying foreign beef?,TRUE,https://www.truthorfiction.com/foreignbeef/
+152,2015-03-17,FDA Said Wellbutrin Generic Drugs Are Not Same as Original,TRUE,https://www.truthorfiction.com/wellbutrin-generic-fda/
+153,2015-03-17,Hobby Lobby is Suing the U.S. Government Over Obamacare,TRUE,https://www.truthorfiction.com/hobby-lobby-lawsuit/
+154,2015-03-20,KFC Using Genetically Engineered Chickens With No Feathers or Beaks,FALSE,https://www.truthorfiction.com/mutant-kfc/
+155,2006-06-22,Do Mr. Clean Magic Erasers contain dangerous chemicals?,FALSE,https://www.snopes.com/fact-check/erasers-edge/
+159,2015-04-08,WalMart has put all their Christian employees on a 'watch list' for the reporting of anti-gay behavior.,FALSE,https://www.snopes.com/fact-check/rights-rollback/
+161,2015-04-08,“Suntrust Bank cancels account because company sells guns.”,FALSE,https://www.politifact.com/factchecks/2015/apr/08/florida-news-flash/suntrust-bank-closed-brooksville-shops-accounts-se/
+162,2015-04-20,The FDA recently discovered that the Arizona Beverage Company uses human urine in many of their products.,FALSE,https://www.snopes.com/fact-check/arizona-tea-exposed-fda-using-human-urine-products/
+164,2015-04-22,Fox has cancelled the second season of 'Empire.',FALSE,https://www.snopes.com/fact-check/fallen-empires/
+165,2015-04-22,"In 2015 the FDA issued a recall for children's Tylenol, Motrin, and Benadryl products.",FALSE,https://www.snopes.com/fact-check/recall-that-recall/
+166,2015-04-23,Various military- and legal-related conspiracy theories explain why several Walmart stores suddenly closed in April 2015.,FALSE,https://www.snopes.com/fact-check/walmart-closure-conspiracy/
+167,2015-05-05,Nuby brand pacifiers are being recalled because they pose a choking hazard to babies.,FALSE,https://www.snopes.com/fact-check/nuby-pacifier-recall/
+168,2015-05-06,A Disney cartoon shows Mickey Mouse using an unusual method to make Swiss cheese.,FALSE,https://www.snopes.com/fact-check/swiss-miss/
+169,2015-05-09,A new tranquilizer dart gun on the market is designed to put children to sleep.,FALSE,https://www.snopes.com/fact-check/false-fda-approves-tranquilizer-dart-guns-that-puts-kids-to-sleep/
+170,2015-05-19,The average age of planes in the Qatar Airways fleet is about four years while Delta Air Lines flies planes that are 35 years old.,FALSE,https://www.politifact.com/factchecks/2015/may/19/akbar-al-baker/qatar-airways-leader-mark/
+171,2015-05-27,Facebook is banning atheists from their social network to reduce cyberbullying.,FALSE,https://www.snopes.com/fact-check/cyber-bully-pulpit/
+172,2015-04-07,The Costco chain will soon be selling bulk marijuana in their Washington stores.,FALSE,https://www.snopes.com/fact-check/kushland-signature/
+173,2015-06-05,“Fox News barely covered (the Duggar family) scandal until Megyn Kelly was able to secure this interview.”,TRUE,https://www.politifact.com/factchecks/2015/jun/05/brian-stelter/brian-stelter-fox-barely-covered-dugger-scandal-un/
+174,2015-06-10,"Disney Fired 250 Employees, Hired Foreign Replacements",TRUE,https://www.truthorfiction.com/disney-fired-250-employees-hired-foreign-replacements/
+177,2015-05-18,The FDA has discovered that Skittles candies are being laced with cocaine.,FALSE,https://www.snopes.com/fact-check/taste-the-cocainebow/
+178,2015-07-02,"A McDonald's sign acknowledges the chain's use of ""french fry grease"" to warm coffee.",FALSE,https://www.snopes.com/fact-check/mcdonalds-french-fry-grease/
+182,2015-07-28,Facebook has deemed the posting of the U.S. Marine Corps emblem a violation of the network's community standards.,FALSE,https://www.snopes.com/fact-check/facebook-usmc-ban/
+186,2015-08-11,"Tyson Foods Plans to Cut U.S. Jobs, Import Chicken from China",FALSE,https://www.truthorfiction.com/tyson-foods-plans-to-cut-u-s-jobs-import-chicken-from-china/
+187,2015-08-18,Walmart Has Recalled 7 Tons of Bananas Infested with Parasitic Worms,FALSE,https://www.truthorfiction.com/walmart-has-recalled-7-tons-of-bananas-infested-with-parasitic-worms/
+189,2015-08-21,Some lots of Huggies brand baby wipes are impregnated with tiny shards of glass.,FALSE,https://www.snopes.com/fact-check/huggies-wipes-glass/
+192,2015-09-14,All Dunkin Donuts locations are closing after the company filed for bankruptcy.,FALSE,https://www.snopes.com/fact-check/dunkin-donuts-bankruptcy-prank/
+197,2015-09-28,Facebook Drug Task Force Now Monitoring All Posts,FALSE,https://www.truthorfiction.com/facebook-drug-task-force-now-monitoring-all-posts/
+198,2015-09-28,Facebook Users Now Have to Pay to Keep Posts Private,FALSE,https://www.truthorfiction.com/facebook-users-now-have-to-pay-to-keep-posts-private/
+199,2015-09-30,The New Apple iOS 9 WiFi Assist Feature Boosts Data Usage,TRUE,https://www.truthorfiction.com/the-new-apple-ios-9-wifi-assist-feature-boosts-data-usage/
+204,2015-10-19,Says CNN deleted an online poll showing Bernie Sanders won the first Democratic presidential debate to help out Hillary Clinton.,FALSE,https://www.politifact.com/factchecks/2015/oct/19/nowthis/no-internet-cnn-did-not-delete-its-poll-showing-be/
+206,2015-10-30,"Facebook removed an image of ""Little Timmy"" saluting the United States flag because ""non-Americans"" found it offensive.",FALSE,https://www.snopes.com/fact-check/little-timmy-facebook-flag/
+208,2015-11-05,"The coffee chain Starbucks removed all mentions of Christmas from their red holiday cups because ""they hate Jesus.""",FALSE,https://www.snopes.com/fact-check/starbucks-red-christmas-cups/
+209,2015-11-09,Did Starbucks Remove Photos of Jesus From its Holiday Cups?,FALSE,https://www.truthorfiction.com/jesus-removed-from-starbucks-christmas-cups-sparking-a-war-on-christmas/
+214,2015-11-25,The official Campbell's customer service Facebook account insulted a customer after she complained about the brand's commercial featuring two dads.,FALSE,https://www.snopes.com/fact-check/campbells-customer-service-facebook/
+215,2015-11-29,Facebook users swarmed Chick-fil-A's Facebook page to complain about imminent discontinuation of cole slaw from the brand's menu.,TRUE,https://www.snopes.com/fact-check/chick-fil-cole-slaw-january-18/
+217,2015-12-07,"Homeless Couple, Meth Lab Found in Walmart Attic",FALSE,https://www.truthorfiction.com/homeless-couple-meth-lab-found-in-walmart-attic/
+218,2015-12-20,Disney has removed items featuring Piglet from their stores due to pressure from the Muslim community.,FALSE,https://www.snopes.com/fact-check/piglet-disney-muslim-demand/
+219,2016-01-20,"The CDC linked a parasitic worm outbreak to the use of ""worm filler"" in McDonald's beef patties.",FALSE,https://www.snopes.com/fact-check/mcdonalds-parasitic-worm-outbreak/
+220,2016-02-08,"Photographs of a six-year-old Happy Meal document that McDonald's food items don't break down or rot like ""real"" food.",FALSE,https://www.snopes.com/fact-check/six-year-old-happy-meal-doesnt-rot/
+221,2016-02-09,The McDonald's fast food chain has implemented a policy barring their customers from buying food for homeless people.,FALSE,https://www.snopes.com/fact-check/mcdonalds-homeless-policy/
+222,2016-02-09,McDonald’s Hamburgers Won't Rot for Years,TRUE,https://www.truthorfiction.com/mcdonalds-hamburgers-dont-rot-for-years/
+223,2016-02-12,Setting your Apple device's date to 1 January 1970 will reveal a retro-themed Easter egg.,FALSE,https://www.snopes.com/fact-check/apples-blast-from-the-past/
+226,2016-03-15,A viral video showing molten copper being poured over a Big Mac definitively proves that McDonald's food is indestructible and indigestible.,FALSE,https://www.snopes.com/fact-check/viral-molten-copper-big-mac/
+227,2016-03-16,Kentucky Fried Chicken Forced to Change Name to KFC,FALSE,https://www.truthorfiction.com/kentucky-fried-chicken-forced-change-name-kfc/
+228,2016-03-23,"Pantene shampoo and conditioner leave a build-up on hair that causes it to heat up and ""smoke"" when combined with highlight foils.",FALSE,https://www.snopes.com/fact-check/pantene-hair-products-causing-highlight-foils-to-catch-fire/
+229,2016-03-23,A video shows Walmart-brand water turning to a dangerous gelatin substance.,FALSE,https://www.snopes.com/fact-check/walmart-gelatin-water-video/
+230,2016-03-25,Milk-Bone dog treats cause cancer in one of every two dogs that eat them.,FALSE,https://www.snopes.com/fact-check/milk-bone-facebook-warning/
+231,2016-03-30,Facebook is censoring posts about Bernie Sanders and the hashtag #FeelTheBern.,FALSE,https://www.snopes.com/fact-check/facebook-bernie-blackout/
+232,2016-03-31,Kohl's declared bankruptcy and is closing all its stores.,FALSE,https://www.snopes.com/fact-check/kohls-bankrupt-closing-818-stores/
+233,2016-03-31,A photograph depicts a sign on a unisex Kroger bathroom addressing recent controversies about gender and restroom use.,TRUE,https://www.snopes.com/fact-check/kroger-unisex-bathroom-sign/
+234,2016-04-03,Disney is banning customers bearing tattoos from all their theme parks.,FALSE,https://www.snopes.com/fact-check/disney-bans-tattoos/
+235,2016-04-05,Coca-Cola issued a recall of Dasani water products after a clear parasite was found in bottles across the United States.,FALSE,https://www.snopes.com/fact-check/dasani-recalled-clear-parasite/
+236,2016-04-14,The entire Goldman Sachs executive board was arrested by the FBI.,FALSE,https://www.snopes.com/fact-check/goldman-sachs-arrested-fbi/
+237,2016-04-18,A McDonald's employee was arrested for masturbating into the restaurant's condiments.,FALSE,https://www.snopes.com/fact-check/mcdonalds-secret-sauce/
+238,2016-04-18,Dr Pepper Saying Goodbye in Summer 2016,FALSE,https://www.truthorfiction.com/dr-pepper-saying-goodbye-summer-2016-fiction/
+239,2016-04-18,Apple Tells Windows Users to Uninstall QuickTime,TRUE,https://www.truthorfiction.com/apple-tells-windows-users-uninstall-quicktime/
+240,2016-04-20,Costco lied about carrying cage-free eggs in their stores.,FALSE,https://www.snopes.com/fact-check/costco-lying-about-cage-free-eggs/
+241,2016-04-21,Was Target ‘Boycotted’ for Not Discriminating Against Transgender Shoppers?,TRUE,https://www.truthorfiction.com/target-policy-transgendered-bathroom-use/
+242,2016-04-25,The Target retail chain has installed urinals in their women's bathrooms.,FALSE,https://www.snopes.com/fact-check/target-urinals/
+244,2016-04-27,An image shows a curt response from a Target customer service representative.,FALSE,https://www.snopes.com/fact-check/target-customer-service-transgender-bathroom/
+245,2016-04-29,Nike makes their sneakers with elephant skins.,FALSE,https://www.snopes.com/fact-check/nike-elephant-shoes-rumor/
+247,2016-05-04,Better Turn Blue Rumor About Facebook Charging Users,FALSE,https://www.truthorfiction.com/better-turn-blue-rumor-about-facebook-charging-users/
+248,2016-05-06,Apple Music is purporsefully deleting files from personal computers.,FALSE,https://www.snopes.com/fact-check/apple-music-deleting-files/
+249,2016-05-17,"Police warned that using ""Facebook Reactions"" is dangerous.",FALSE,https://www.snopes.com/fact-check/facebook-reactions-is-dangerous/
+250,2016-05-18,Target has stopped selling the Bible.,FALSE,https://www.snopes.com/fact-check/target-holy-bible-ban/
+251,2016-05-19,Target will no longer sell American flags in its stores.,FALSE,https://www.snopes.com/fact-check/target-american-flag-removal/
+252,2016-06-01,General Mills Gold Medal Flour Recall,TRUE,https://www.truthorfiction.com/general-mills-gold-medal-flour-recall/
+253,2016-06-01,The Taco Bell fast food chain is closing all of their locations.,FALSE,https://www.snopes.com/fact-check/taco-bell-closing/
+254,2016-06-10,A video documents search engine Google manipulating results in favor of Hillary Clinton.,FALSE,https://www.snopes.com/fact-check/google-manipulate-hillary-clinton/
+255,2016-06-16,Amazon.com CEO and founder Jeff Bezos has revoked Donald Trump's shopping privileges.,FALSE,https://www.snopes.com/fact-check/jeff-bezos-donald-trump-amazon/
+256,2016-06-17,Google News carried an Atlanta Sun Times article about the Orlando shooting several hours prior to the incident.,FALSE,https://www.snopes.com/fact-check/google-orlando-pulse-shooting-advance/
+257,2016-06-17,"Facebook is banning ""amen"" posts.",FALSE,https://www.snopes.com/fact-check/facebook-amen-ban/
+258,2016-06-21,"The movie ""Finding Dory"" features a transgender stingray named StingRhonda.",FALSE,https://www.snopes.com/fact-check/finding-dory-transgender-stingray/
+259,2016-06-23,"“Attempts to find things like, ‘crime,’ ‘criminal activity,’ ‘indictment,’ have been filtered out by Google” in favor of Hillary Clinton.",FALSE,https://www.politifact.com/factchecks/2016/jun/23/andrew-napolitano/did-google-adjust-its-autocomplete-algorithm-hide-/
+260,2016-07-12,Pandora Radio Warns that Accounts Risk Being Hacked,TRUE,https://www.truthorfiction.com/pandora-radio-warns-accounts-risk-hacked/
+261,2016-07-21,Netflix CEO Reed Hastings said that Donald Trump 'would destroy much of what is great about America.',TRUE,https://www.snopes.com/fact-check/netflix-ceo-donald-trump/
+262,2016-08-11,Twitter is shutting down in 2017 due to cyberbullying.,FALSE,https://www.snopes.com/fact-check/twitter-shutting-down-in-2017/
+263,2016-08-14,Fox News Channel CEO Roger Ailes said that 'the truth is whatever people will believe.',FALSE,https://www.snopes.com/fact-check/roger-ailes-truth-believe/
+264,2016-08-15,Retailer Forever 21 is selling rings and other jewelry that include swastikas.,FALSE,https://www.snopes.com/fact-check/forever-21-swastika-rings/
+265,2016-08-17,Netflix has cancelled season 5 of the popular prison drama 'Orange Is the New Black.',FALSE,https://www.snopes.com/fact-check/netflix-orange-is-the-new-black-cancelled/
+266,2016-08-25,"Cheez-It brand crackers contain the preservative TBHQ, which is made from butane and is dangerous to consume.",FALSE,https://www.snopes.com/fact-check/cheez-it-tbhq/
+267,2016-08-25,Mylan CEO Heather Bresch donated a large sum of money to the Clinton Foundation.,FALSE,https://www.snopes.com/fact-check/mylan-ceo-clinton-foundation/
+268,2016-09-12,Facebook is banning all Christian-themed content but will allow every other religion to share faith-based material on their social network.,FALSE,https://www.snopes.com/fact-check/facebook-bans-christian-content/
+269,2016-09-15,"WhatsApp will share personal user information with Facebook, who will make it publicly available.",FALSE,https://www.snopes.com/fact-check/whatsapp-share-with-facebook/
+271,2016-09-27,"An image depicts a Tiffany-made slave collar on display at the National Museum of African American History and Culture in Washington, D.C.",FALSE,https://www.snopes.com/fact-check/tiffany-chokers-slave-collars/
+272,2016-09-29,"Mark Zuckerberg will delete Donald Trump's or Hillary Clinton's Facebook pages for 500,000 likes.",FALSE,https://www.snopes.com/fact-check/zuckerberg-removing-pages/
+273,2016-10-25,Michael Kors uses fur from dogs that were skinned alive in manufacturing the brand's products.,FALSE,https://www.snopes.com/fact-check/michael-kors-dog-fur-petition/
+274,2016-10-28,"Fox News admitted the investigation into the Benghazi deaths was a ""complete hoax.""",FALSE,https://www.snopes.com/fact-check/fox-news-benghazi-probe-hoax/
+275,2016-11-03,"Calls for Starbucks Boycott Follow Clinton Endorsement, Cup Release",TRUE,https://www.truthorfiction.com/calls-for-starbucks-boycott-follow-clinton-endorsement-cup-release/
+276,2016-11-04,Dunkin Donuts' new holiday cup features an image of Richard Dawkins giving the finger.,FALSE,https://www.snopes.com/fact-check/dunkin-donuts-holiday-cup/
+277,2016-11-15,"After Donald Trump won the 2016 election, Ford decided to move production of their vehicles from Mexico to Ohio.",FALSE,https://www.snopes.com/fact-check/ford-from-mexico-to-ohio/
+279,2016-11-15,"Pepsi CEO Indra Nooyi told Donald Trump supporters to ""take their business elsewhere.""",FALSE,https://www.snopes.com/fact-check/pepsi-ceo-tells-trump-supporters-to-take-their-business-elsewhere/
+280,2016-11-17,Celebrity Cruise lines released an ad saying that Donald Trump's supporters were no longer welcome on their ships.,FALSE,https://www.snopes.com/fact-check/celebrity-cruise-lines-attacks-trump-and-his-supporters-in-new-ad/
+281,2016-11-23,An activist group has launched a holiday-season boycott against chain retailer Target.,TRUE,https://www.snopes.com/fact-check/activists-target-big-box-chain-target-with-holiday-boycott/
+282,2016-11-27,"Mattel is introducing ""Public Assistance Barbie"" for the holidays.",FALSE,https://www.snopes.com/fact-check/public-assistance-barbie/
+283,2016-11-29,CNN accidentally aired 30 minutes of pornography in Boston on Thanksgiving night.,FALSE,https://www.politifact.com/factchecks/2016/nov/29/blog-posting/reports-cnn-showed-pornography-instead-anthony-bou/
+284,2016-11-30,"Apple's purge of ""fake news"" apps from the App store started with the removal of Breitbart News in November 2016.",FALSE,https://www.snopes.com/fact-check/breitbart-news-app-removed-from-the-apple-store/
+285,2016-12-07,United Airlines will begin charging for overhead bin space.,FALSE,https://www.snopes.com/fact-check/united-airlines-begin-charging-use-overhead-storage/
+286,2016-12-07,"The company Harry & David had no concerns about advertising with Breitbart, saying they were ""neutral"" on issues of racism and anti-Semitism.",FALSE,https://www.snopes.com/fact-check/harry-david-says-company-neutral-racism-neo-nazis/
+287,2016-12-08,"Facebook users should share a photo of a bacon sandwich because Facebook deemed it ""offensive.""",FALSE,https://www.snopes.com/fact-check/bacon-sandwich-reported-offensive-facebook/
+288,2016-12-09,"""Star Wars: Rogue One"" was re-shot to add an anti-Trump scene.",FALSE,https://www.snopes.com/fact-check/star-wars-anti-trump-scene/
+289,2016-12-14,McDonald's released a holiday cup that unintentionally featured a risqué image.,FALSE,https://www.snopes.com/fact-check/mcdonalds-mitten-cups/
+290,2016-12-15,"An Indiana man filmed Comcast Xfinity repairmen causing automobile accidents, then refusing to take responsibility.",TRUE,https://www.snopes.com/fact-check/comcasts-car-crash/
+291,2016-12-20,Former New York City mayor Rudy Giuliani was suspended from Twitter after sending messages about Pizzagate.,FALSE,https://www.snopes.com/fact-check/rudy-giuliani-banned-from-twitter-for-pizzagate-tweets/
+293,2016-12-21,Adam Saleh was ejected from a Delta flight for speaking Arabic.,FALSE,https://www.snopes.com/fact-check/did-delta-eject-passenger-adam-saleh-for-speaking-arabic/
+294,2016-12-26,"Telling Siri to ""charge my phone to 100 percent"" will cause the virtual assistant to surreptitiously dial 911 or summon emergency services.",FALSE,https://www.snopes.com/fact-check/siri-charge-phone-police/
+295,2016-12-28,Walmart has recalled holiday rawhide bones for dogs because they are laced with formaldehyde and have already killed at least one dog.,FALSE,https://www.snopes.com/fact-check/are-walmart-holiday-rawhide-bones-toxic-to-dogs/
+296,2017-01-04,Symbols embossed on the exterior surfaces of Oreo cookies link the product to the alleged conspiratorial activities of the Knights Templar and Freemasons.,FALSE,https://www.snopes.com/fact-check/secret-symbols-oreo-cookies/
+297,2017-01-05,Instructions explain how to block Facebook users who are following you without your knowledge.,FALSE,https://www.snopes.com/fact-check/facebook-paying-spies/
+298,2017-01-06,Says Vicks VapoRub caused a child’s death.,FALSE,https://www.politifact.com/factchecks/2017/jan/06/blog-posting/parenting-blog-falsely-claims-vicks-vaporub-was-fa/
+299,2017-02-02,A man named Caleb Lee asked for a military discount and was berated by a Pizza Hut manager for his purported sense of entitlement.,FALSE,https://www.snopes.com/fact-check/caleb-lee-pizza-hut/
+300,2017-02-06,Evolution Fresh brand cold-pressed juices and smoothies are 'poison.',FALSE,https://www.snopes.com/fact-check/evolution-fresh-drinks/
+302,2017-02-15,Retail chain Nordstrom filed for Chapter 11 bankruptcy after Scott Baio boycotts.,FALSE,https://www.snopes.com/fact-check/nordstrom-chapter-11-baio-boycott/
+306,2017-03-09,"Longtime Fox News anchor Shepard Smith has been fired for being ""too controversial.""",FALSE,https://www.snopes.com/fact-check/shepard-smith-fired-from-fox-news/
+307,2017-03-14,"Mark Zuckerberg said that he was ""disgusted with social media"" and that he was leaving Facebook as a result.",FALSE,https://www.snopes.com/fact-check/mark-zuckerberg-resignation/
+308,2017-03-14,Netflix is shutting down in June 2017 because too many people share their accounts with their friends.,FALSE,https://www.snopes.com/fact-check/netflix-to-be-discontinued/
+309,2017-03-21,The “Naked” line of juices and smoothies contain the toxic preservative formaldehyde.,FALSE,https://www.snopes.com/fact-check/naked-juices-and-smoothies-formaldehyde/
+310,2017-04-03,Disney announced that the Simba character would be portrayed as gay in their remake of 'The Lion King.',FALSE,https://www.snopes.com/fact-check/simba-gay-lion-king-remake/
+311,2017-04-11,An image shows the heavily armed officers of United Airlines' Special Seating and Apparel Division.,FALSE,https://www.snopes.com/fact-check/united-airlines-seating-and-apparel/
+312,2017-04-14,"A United Airlines passenger forcibly removed from an airplane “was in his seat, he has every right to stay there.”",FALSE,https://www.politifact.com/factchecks/2017/apr/14/andrew-napolitano/united-airlines-passenger-had-every-right-stay-pla/
+313,2017-04-15,Photograph captures United Airlines passengers wearing protective crash helmets.,FALSE,https://www.snopes.com/fact-check/united-passengers-crash-helmets/
+314,2017-04-17,A United Airlines flight attendant slapped a 7 month-old baby in the face for crying during a flight.,FALSE,https://www.snopes.com/fact-check/united-airlines-baby-slap/
+315,2017-05-10,"Fox News reported the former FBI director had resigned, when he had in fact been fired.",TRUE,https://www.snopes.com/fact-check/fox-news-comey/
+316,2017-05-12,Ulta Beauty will close its doors following a buyout by competitor Sephora.,FALSE,https://www.snopes.com/fact-check/ulta-closing-sephora-buyout/
+317,2017-05-14,Fox News Channel host Tucker Carlson succumbed to injuries from an automobile accident.,FALSE,https://www.snopes.com/fact-check/tucker-carlson-car-crash/
+318,2017-05-24,"Trisodium Phosphate Lurks in Lucky Charms, General Mills Cereal",TRUE,https://www.truthorfiction.com/trisodium-phosphate-lurks-lucky-charms-general-mills-cereal/
+319,2017-05-25,"Taco Bell Files For Bankruptcy, Closing All Restaurants",FALSE,https://www.truthorfiction.com/taco-bell-files-bankruptcy/
+320,2017-05-29,"A man claimed drinking Starbucks' Unicorn Frappuccino ""made him gay.""",FALSE,https://www.snopes.com/fact-check/unicorn-frappuccino-gay/
+321,2017-06-04,First Lady Melania Trump banned all Monsanto products from the White House after reading about the dangers of genetically modified foods.,FALSE,https://www.snopes.com/fact-check/melania-trump-bans-monsanto/
+322,2017-06-06,Fox News showed a parody account for Reality Winner during a live broadcast.,FALSE,https://www.snopes.com/fact-check/fox-news-reality-winner-parody-account-broadcast/
+323,2017-06-06,Facebook revised its position on to female toplessness or nipple exposure in imagery as of May 2017.,FALSE,https://www.snopes.com/fact-check/facebook-lifts-nipple-ban/
+324,2017-06-07,Sears sold 'Free Palestine' shirts on its web site.,TRUE,https://www.snopes.com/fact-check/sears-sell-free-palestine-shirts/
+325,2017-06-29,"KFC in Dearborn uses separate lines for men and women, a menu written in Arabic, and abides by Shariah Law.",FALSE,https://www.snopes.com/fact-check/kfc-dearborn-shariah-law/
+329,2017-07-10,An Oregon man was fired from his job at Home Depot after helping police stop a kidnapping.,TRUE,https://www.snopes.com/fact-check/man-fired-stop-kidnapping/
+330,2017-07-19,"In June 2017, the FDA announced it would be banning the use of triclosan in various products, including Colgate Total.",FALSE,https://www.snopes.com/fact-check/colgate-total-triclosan/
+331,2017-07-23,"A waste company will be offering curbside dead body pickup service to offset “TrumpCare.""",FALSE,https://www.snopes.com/fact-check/waste-management-body-pickup/
+332,2017-07-25,Wendy's restaurants replaced workers with machines at thousands of locations because of a hike in the minimum wage.,FALSE,https://www.snopes.com/fact-check/wendys-kiosks-minimum-wage/
+333,2017-07-25,CNN (and other news media outlets) buried the Justine Damond shooting story because she was white and the officer who shot her was a black Muslim immigrant.,FALSE,https://www.snopes.com/fact-check/cnn-justine-damond/
+334,2017-07-26,"Walmart has been adding a ""phantom charge"" of $10 to shoppers' bills for 10 years.",FALSE,https://www.snopes.com/fact-check/walmart-jajket/
+335,2017-07-26,“Twitter reaches only 15 percent of the population.”,TRUE,https://www.politifact.com/factchecks/2017/jul/26/mark-cuban/mark-cuban-says-twitter-reaches-only-15-population/
+336,2017-08-01,Concerned artificial intelligence researchers hurriedly abandoned an experimental chatbot program after they realized that the bots were inventing their own language.,FALSE,https://www.snopes.com/fact-check/facebook-ai-developed-own-language/
+337,2017-08-03,"In August 2017, the makers of Pepto-Bismol added xylitol, a sugar substitute harmful to dogs, as an ingredient",FALSE,https://www.snopes.com/fact-check/pepto-xylitol/
+338,2017-08-10,McDonald's McRib Sandwiches Made From Inverted Pork Rectums,FALSE,https://www.truthorfiction.com/mcdonalds-mcrib-pork-rectum/
+339,2017-08-14,"Starbucks Muslim Workers Slip Feces into Coffee, Spread Tuberculosis",FALSE,https://www.truthorfiction.com/starbucks-muslim-workers-feces-fiction/
+340,2017-09-14,Walt Disney announced that they were permanently closing the Fort Wilderness Campgrounds due to damage from Hurricane Irma.,FALSE,https://www.snopes.com/fact-check/permanent-closure-walt-disney-world-due-hurricane-irma/
+341,2017-09-20,"Dollar General, Family Dollar, or Dollar Tree is closing all stores.",FALSE,https://www.snopes.com/fact-check/dollar-tree-closing-stores/
+344,2017-09-25,“Fox Sports cancels all NFL broadcasts ‘until players respect the flag.’ “,FALSE,https://www.politifact.com/factchecks/2017/sep/25/thelastlineofdefenseorg/fox-still-broadcast-nfl-games-after-protests-despi/
+345,2017-10-02,Nike Drops Dallas Cowboys Sponsorship Deal Over National Anthem Protests,FALSE,https://www.truthorfiction.com/nike-drops-dallas-cowboy-national-anthem-protest/
+346,2017-10-30,Fox News didn't report breaking political news about the indictment of Paul Manafort and instead ran coverage of controversy involving a cheeseburger emoji.,FALSE,https://www.snopes.com/fact-check/fox-news-manafort-blackout-cheeseburger-emoji/
+347,2017-11-13,"A Facebook Live video shows careless food waste at a Celina, Ohio Walmart.",FALSE,https://www.snopes.com/fact-check/food-waste-walmart/
+348,2017-11-29,Taco Bell (or its owner) is the main financier of Alabama politician Roy Moore's Senate campaign.,FALSE,https://www.snopes.com/fact-check/is-taco-bell-financial-backer-moore/
+349,2017-12-05,"Walmart temporarily sold a shirt bearing the words ""Rope. Tree. Journalist. Some Assembly Required.""",TRUE,https://www.snopes.com/fact-check/walmart-journalist-t-shirts/
+350,2017-12-06,Changing your Twitter profile's country setting to Germany will cause Nazi-related accounts to be blocked from view.,TRUE,https://www.snopes.com/fact-check/twitter-germany-nazis/
+352,2017-12-13,Eddie Bauer clothing stores destroy and discard leftover products rather than giving them intact to charity.,FALSE,https://www.snopes.com/fact-check/do-eddie-bauer-stores-destroy-clothes/
+353,2017-12-14,"Retailers are using ""disappearing ink"" on receipts to limit or enforce a strict window on returns.",FALSE,https://www.snopes.com/fact-check/retailers-using-disappearing-ink-receipts-discourage-returns/
+354,2017-12-14,A rogue Amazon drone attempted to deliver a bomb to the White House.,FALSE,https://www.snopes.com/fact-check/rogue-amazon-drone-white-house/
+355,2017-12-20,"Letter from Mark, the Director of Facebook: Facebook to Begin Charging",FALSE,https://www.truthorfiction.com/letter-mark-director-facebook-facebook-begin-charging-fiction/
+356,2018-01-02,“World’s most popular candy to be removed from shelves by December 2017.”,FALSE,https://www.politifact.com/factchecks/2018/jan/02/musclecarusainfo/no-reeses-peanut-butter-cups-were-not-removed-shel/
+359,2018-01-10,A woman named Shanell Rivers put blood and dog feces into various products at a Starbucks in Atlanta.,FALSE,https://www.snopes.com/fact-check/shanell-rivers-put-blood-dog-feces-into-starbucks-products/
+360,2018-01-12,"In January 2018, Walmart announced a plan to close 250 Sam's Club warehouses, leaving 100,000 workers jobless.",FALSE,https://www.snopes.com/fact-check/sams-club-jobs/
+361,2018-01-17,The Norwegian Cruise Line posted a message on one of their ships explaining that the open pizza bar was for consumption only and asked passengers to refrain from having sex with their lunches.,FALSE,https://www.snopes.com/fact-check/cruise-ship-pizza-warning/
+362,2018-01-26,"Fox News Channel was banned in Australia and New Zealand after being deemed ""propaganda.""",FALSE,https://www.snopes.com/fact-check/fox-news-banned-australia-new-zealand/
+363,2018-01-31,A woman seeking to bring her peacock along on a flight as an emotional support animal was denied permission to do so by United Airlines.,TRUE,https://www.snopes.com/fact-check/united-airlines-emotional-support-peacock/
+364,2018-02-06,A new Facebook algorithm only shows posts from about two dozen friends in your newsfeed.,FALSE,https://www.snopes.com/fact-check/new-facebook-algorithm-26-friends/
+366,2018-02-22,"CNN asked a survivor of the 14 February 2018 mass shooting in Parkland, Florida to deliver scripted remarks during a televised town hall.",FALSE,https://www.snopes.com/fact-check/did-cnn-give-shooting-survivor-questions/
+367,2018-02-26,Pepsi admitted that their soda contains cancer-causing ingredients.,FALSE,https://www.snopes.com/fact-check/pepsi-ingredients-regulation/
+368,2018-03-01,"The vice president of Pfizer said human papillomavirus vaccine Gardasil is ""deadly.""",FALSE,https://www.snopes.com/fact-check/did-pfizers-vp-blow-whistle-gardasil/
+369,2018-03-02,Says Delta offers a discount to Planned Parenthood.,FALSE,https://www.politifact.com/factchecks/2018/mar/02/michael-williams-georgia/georgia-senators-false-claim-about-delta-discount-/
+370,2018-03-12,Harley-Davidson announced in March 2018 that they were closing a Wisconsin plant and moving all manufacturing to Thailand in response to President Donald Trump's just-announced steel tariffs.,FALSE,https://www.snopes.com/fact-check/harley-davidson-steel-tariffs/
+372,2018-03-19,"Munilla Construction Management, the construction firm that built the bridge at Florida International University that collapsed in March 2018, is an all-female company.",FALSE,https://www.snopes.com/fact-check/was-all-female-responsible-bridge-collapse/
+373,2018-03-20,Rihanna's Instagram message to followers to throw away the Snapchat app caused the company's share value to fall by hundreds of millions of dollars in one day.,TRUE,https://www.snopes.com/fact-check/rihanna-snapchat/
+374,2018-04-03,There is a section of every Facebook user profile that attempts to list them by political category.,TRUE,https://www.snopes.com/fact-check/facebook-categorize-users-political-preferences/
+375,2018-04-04,Whistleblower Christopher Wylie's Facebook account was suspended after he came forward with allegations that Cambridge Analytica improperly acquired users' profile data.,TRUE,https://www.snopes.com/fact-check/facebook-suspend-account-whistleblower-exposed-cambridge-analytica/
+377,2018-04-06,"Facebook users are entitled to $17,500 each as compensation over a ""data breach"" involving Cambridge Analytica.",FALSE,https://www.snopes.com/fact-check/facebook-data-breach-cash/
+380,2018-04-13,"Fortnite Games announced on Twitter that it is ending ""Battle Royale"" due to a copyright infringement lawsuit from a competitor.",FALSE,https://www.snopes.com/fact-check/fortnite-battle-royale-ending/
+381,2018-04-18,Did Mark Zuckerberg Announce That He Will Close Facebook?,FALSE,https://www.truthorfiction.com/mark-zuckerberg-announces-hes-closing-facebook-fiction/
+382,2018-05-01,"A Kentucky business owner found out he had been paying the electric bills of an Ohio River bridge, in addition to his own, for five months.",TRUE,https://www.snopes.com/fact-check/pay-bridge-electrical-bill/
+383,2018-05-10,The McDonald’s fast food chain announced they will be phasing out the Big Mac by July 1.,FALSE,https://www.snopes.com/fact-check/mcdonalds-menu-big-mac/
+384,2018-05-16,AmazonSmile Removes Anti-LGBTQ Legal Group from Donation Program,TRUE,https://www.truthorfiction.com/amazonsmile-removes-pro-family-groups-from-eligible-charities-mostly-truth/
+385,2018-05-18,"Facebook vice president Jeff Rothschild said ""In order to finalize the New World Order process we need a 3rd world war to exterminate 90% of the world's population.""",FALSE,https://www.snopes.com/fact-check/jeff-rothschild-third-world-war/
+386,2018-05-20,Capriccio Bubbly Sangria beverages are contaminated with HIV.,FALSE,https://www.snopes.com/fact-check/contaminated-capriccio-sangria/
+387,2018-05-21,The CEO of Wonder Bread has cut that company's ties with the NRA and other conservative companies.,FALSE,https://www.snopes.com/fact-check/wonder-bread-ceo-nra/
+388,2018-05-21,"Due to a year-over-year decline in overall viewership during the second week of May 2018, CNN is on the verge of permanently closing its doors.",FALSE,https://www.snopes.com/fact-check/cnn-ratings-plunge/
+389,2018-05-24,Did Facebook Hire George Soros to Help Moderate Elections?,FALSE,https://www.truthorfiction.com/facebook-hires-george-soros-fiction/
+390,2018-05-29,A Home Depot representative posted a caustic social media comment in response to a Fox News article.,FALSE,https://www.snopes.com/fact-check/home-depot-hat-response/
+391,2018-05-29,"Starbucks is giving away free coffee for a year to anyone who can damage their new ""shatter-proof"" windows.",FALSE,https://www.snopes.com/fact-check/starbucks-shatter-proof-windows/
+393,2018-06-01,"“FOX Network Picks Up ‘Roseanne,’ Saying It Has No Problem With Occasional Racism”",FALSE,https://www.politifact.com/factchecks/2018/jun/01/blog-posting/website-falsely-claims-fox-announced-plans-pick-ro/
+394,2018-06-01,"An official sign for Starbucks racial bias training explained that stores were closed to ""educate white people about their racism.""",FALSE,https://www.snopes.com/fact-check/sign-starbucks-racial-bias-training-single-white-people/
+395,2018-06-03,"Starbucks CEO Kevin Johnson announced a new policy under which ""Patrons of color will be allowed to move to the head of the line at all of our locations.""",FALSE,https://www.snopes.com/fact-check/starbucks-head-of-the-line/
+397,2018-06-10,McDonald's is planning to replace all the cashiers in their restaurants with robots by the end of 2020.,FALSE,https://www.snopes.com/fact-check/mcdonalds-robot-cashiers/
+398,2018-06-15,A man sued McDonald's because he was still depressed after eating a Happy Meal.,FALSE,https://www.snopes.com/fact-check/man-sue-mcdonalds-depressed-eating-happy-meal/
+399,2018-06-25,L.L. Bean enacted a ban on hiring gun owners because former First Lady Michelle Obama is its main stockholder.,FALSE,https://www.snopes.com/fact-check/is-ll-bean-refusing-hire-gun-owners/
+400,2018-06-27,“Red Hen owner just issued sick threat to Sarah Sanders”,FALSE,https://www.politifact.com/factchecks/2018/jun/27/houston-post/no-red-hen-owner-didnt-threaten-sarah-huckabee-san/
+401,2018-06-27,"Harley-Davidson's chief executive officer Matthew Levatich called President Trump ""a moron.""",FALSE,https://www.snopes.com/fact-check/did-ceo-harley-davidson-trump-moron/
+402,2018-06-28,“Twitter caught leaking Donald Trump’s private messages in undercover sting.”,FALSE,https://www.politifact.com/factchecks/2018/jun/28/blog-posting/website-falsely-claimed-twitter-caught-leaking-pri/
+403,2018-07-17,"Mandalay Bay, the Las Vegas hotel from which a gunman opened fire on a concert crowd of 20,000, filed lawsuits against mass shooting victims.",TRUE,https://www.snopes.com/fact-check/mandalay-bay-suing-mass-shooting-victims/
+404,2018-08-01,Starbucks is replacing single-use plastic straws with paper straws wrapped in single-use plastic packaging.,FALSE,https://www.snopes.com/fact-check/starbucks-plastic-straws/
+405,2018-08-03,Facebook is taking down a photograph showing the interment of the remains of U.S. war dead returned by North Korea.,FALSE,https://www.snopes.com/fact-check/facebook-korean-war-photo/
+406,2018-08-22,A viral screenshot shows a Fox News contributor debating the 'War on Christmas' while other news networks reported on Michael Cohen's guilty pleas.,FALSE,https://www.snopes.com/fact-check/fox-news-festivus-michael-cohen/
+407,2018-08-28,"Google CFO ""Martin Brailey"" admitted that the online giant was rigging search results against President Trump.",FALSE,https://www.snopes.com/fact-check/google-exec-rigging-trump/
+408,2018-08-30,Google failed to promote President Trump's State of the Union address on their homepage despite having done so for the previous administration.,FALSE,https://www.snopes.com/fact-check/google-sotu-promotion/
+410,2018-09-04,"The United States government canceled an $80 million contract with sports apparel manufacture Nike, Inc. because the company ""hates America"" and ""disrespects dead veterans.""",FALSE,https://www.snopes.com/fact-check/federal-government-cancel-nike-contract/
+411,2018-09-05,"In September 2018, the University of Alabama football program ended its uniform contract with Nike, in response to Nike's endorsement deal with Colin Kaepernick.",FALSE,https://www.snopes.com/fact-check/nike-alabama/
+415,2018-09-06,"In September 2018, Taya Kyle posted a Facebook message that strongly criticized the tone and slogan of Nike's recently-unveiled campaign with Colin Kaepernick.",TRUE,https://www.snopes.com/fact-check/taya-kyle-nike-american-sniper/
+417,2018-09-08,Nike released a statement urging disgruntled consumers to donate clothing to veterans rather than burning it.,FALSE,https://www.snopes.com/fact-check/nike-donate-clothing-veterans/
+418,2018-09-10,"Ford USA announced in September 2018 that Colin Kaepernick would star in their new ""Built Ford Tough"" advertisements.",FALSE,https://www.snopes.com/fact-check/ford-kaepernick-ad-campaign/
+419,2018-09-10,"Nike, Inc. canceled their endorsement contract with former NFL player Colin Kaepernick after he was arrested for trespassing on a football field.",FALSE,https://www.snopes.com/fact-check/nike-fire-colin-kaepernick-after-arrest/
+420,2018-09-11,Nike released a line of sneakers designed to look as if they had been burned in order get back at consumers who destroyed their products in protest.,FALSE,https://www.snopes.com/fact-check/nike-burned-sneakers/
+421,2018-09-12,The Nike sports apparel company owns the Chevrolet automobile brand.,FALSE,https://www.snopes.com/fact-check/does-nike-own-chevrolet/
+422,2018-09-14,The National Association of Police Organizations called on its members to boycott Nike after the company announced a commercial deal with Colin Kaepernick.,TRUE,https://www.snopes.com/fact-check/napo-police-boycott-nike/
+423,2018-10-05,Facebook users who donated to charities on a one-time basis were actually debited that amount every month for one year.,FALSE,https://www.snopes.com/fact-check/facebook-birthday-donations/
+424,2018-11-06,George Soros is funding the distribution of prepaid MasterCard debit cards to refugees through the U.N.,FALSE,https://www.snopes.com/fact-check/soros-refugee-debit-cards/
+426,2018-11-07,The Carnival cruise ship 'Triumph' overturned and sank off the coast of Mexico in November 2018.,FALSE,https://www.snopes.com/fact-check/carnival-triumph-overturn/
+428,2018-11-15,Facebook is deleting an image of a cross carved in honor fallen firefighters.,FALSE,https://www.snopes.com/fact-check/cross-honor-fallen-firefighters/
+429,2018-11-28,A video shows customers looting a Walmart after they realized the store didn't have enough security guards.,FALSE,https://www.snopes.com/fact-check/walmart-looting-video/
+430,2018-12-04,Is 'Friends' Leaving Netflix in January 2019?,FALSE,https://www.truthorfiction.com/is-friends-leaving-netflix-in-january-2019/
+431,2018-12-18,"CNN host Don Lemon said ""the biggest terror threat in this country is white men.""",TRUE,https://www.snopes.com/fact-check/don-lemon-terror-threat/
+432,2019-01-18,Facebook has been kicking inactive users out of groups.,TRUE,https://www.snopes.com/fact-check/facebook-groups-participate/
+433,2019-01-23,Pepsi admitted an employee contaminated its products with AIDS.,FALSE,https://www.politifact.com/factchecks/2019/jan/23/facebook-posts/no-pepsi-employee-didnt-contaminate-companys-produ/
+434,2019-02-09,"Dr. Daniel Pollack-Pelzner, a professor of English literature at Linfield College, wrote an opinion column published in January 2019, in which he described elements of the 1964 film ""Mary Poppins"" as racist.",TRUE,https://www.snopes.com/fact-check/mary-poppins-racist/
+436,2019-02-13,"A racist caricature called ""Jigaboo"" served as the original inspiration for the Mickey Mouse character.",FALSE,https://www.snopes.com/fact-check/mickey-mouse-racial-caricature/
+437,2019-02-15,"Disney animators hid a risqué image in sand dunes visible in ""The Lion King"" animated film.",FALSE,https://www.snopes.com/fact-check/lion-king-sand-dunes/
+441,2019-02-26,"Tommy Robinson Banned from Facebook, Instagram",TRUE,https://www.truthorfiction.com/tommy-robinson-banned-from-facebook-instagram/
+442,2019-03-05,A photograph of U.S. Rep. Rashida Tlaib being arrested is being removed from Facebook to protect her reputation.,FALSE,https://www.snopes.com/fact-check/rashida-tlaib-arrest-facebook/
+444,2019-03-28,"""Child sex doll"" products were briefly available via Amazon in March 2019.",TRUE,https://www.snopes.com/fact-check/amazon-child-sex-dolls/
+445,2019-04-02,"A viral image shows an actual Mattel product called ""Abortion Barbie.""",FALSE,https://www.snopes.com/fact-check/abortion-barbie-doll/
+447,2019-04-22,"An official Google Doodle commemorates Ramadan, but none celebrates the holiday of Easter.",FALSE,https://www.snopes.com/fact-check/google-doodle-ramadan-easter/
+448,2019-04-29,Chase Bank deleted a tweet advising consumers to shore up low account balances by not eating out or buying coffee.,TRUE,https://www.snopes.com/fact-check/chase-bank-deleted-tweet/
+449,2019-04-29,Does Facebook Deem Images of 9/11 Offensive and Prohibit Them?,FALSE,https://www.truthorfiction.com/does-facebook-deem-images-of-9-11-offensive-and-prohibit-them/
+453,2019-05-31,"Target is donating $100,000 to ""promote gay lifestyles to school children.""",FALSE,https://www.snopes.com/fact-check/target-donating-100000-lgbt/
+454,2019-06-12,A video of Mark Zuckerberg shows him talking about controlling “billions of people’s stolen data” to control the future.,FALSE,https://www.politifact.com/factchecks/2019/jun/12/instagram-posts/zuckerberg-video-about-billions-peoples-stolen-dat/
+455,2019-06-14,A new Facebook feature enabling users to report problems by shaking their phones has caused some users to be inadvertently reported for abuse and suspended.,FALSE,https://www.snopes.com/fact-check/shake-phone-facebook-jail/
+457,2019-07-10,Was Lil Nas X Dropped by Wrangler After He Came Out as Gay?,FALSE,https://www.truthorfiction.com/was-lil-nas-x-dropped-by-wrangler-after-he-came-out-as-gay/
+461,2019-07-23,"Mark Zuckerberg admitted or bragged that Facebook banned pro-life advertising, in particular, during Ireland's 2018 abortion-referendum campaign.",FALSE,https://www.snopes.com/fact-check/zuckerberg-facebook-ireland-ads/
+462,2019-07-23,"“Fox ‘News’ just announced that they will not air Mueller’s testimony about his report, which they claim ‘exonerates’ Trump.”",FALSE,https://www.politifact.com/factchecks/2019/jul/23/occupy-democrats/no-fox-news-not-snubbing-muellers-testimony/
+463,2019-07-30,Are 'Beyond Meat' or 'Impossible Burger' Ingredients Indistinguishable From Dog Food?,FALSE,https://www.truthorfiction.com/are-beyond-meat-or-impossible-burger-ingredients-indistinguishable-from-dog-food/
+465,2019-08-12,A Fox News affiliate reported on a shooting before it happened.,FALSE,https://www.politifact.com/factchecks/2019/aug/12/viral-image/no-el-paso-fox-news-affiliate-didnt-report-shootin/
+466,2019-08-16,Kellogg's Corn Flakes were originally created in an effort to discourage American consumers from masturbating.,FALSE,https://www.snopes.com/fact-check/kelloggs-corn-flakes-masturbation/
+467,2019-08-19,Is Facebook Ending Group Chats?,FALSE,https://www.truthorfiction.com/on-august-22-2019-is-facebook-ending-group-chat/
+468,2019-08-19,"“Wow, Report Just Out! Google manipulated from 2.6 million to 16 million votes for Hillary Clinton in 2016 Election!”",FALSE,https://www.politifact.com/factchecks/2019/aug/19/donald-trump/donald-trump-wrong-google-manipulating-election-re/
+469,2019-08-22,Instagram users must post a note or “everything you’ve ever posted becomes public from today.”,FALSE,https://www.politifact.com/factchecks/2019/aug/22/viral-image/dont-fall-instagram-hoax/
+470,2019-08-26,The toy company Hasbro acquired Death Row Records.,TRUE,https://www.snopes.com/fact-check/hasbro-toys-death-row-records/
+473,2019-09-12,Court testimony proved that a biotech company harvests organs from live fetuses.,FALSE,https://www.snopes.com/fact-check/testimony-biotech-company/
+474,2019-10-08,"In October 2019, Barnes & Noble sold or marketed a satire of Donald Trump's presidency as a children's book, or placed it in the children's section of stores.",FALSE,https://www.snopes.com/fact-check/barnes-noble-trump-pig-children/
+476,2019-10-14,"Google has defined the word ""parasite"" as a ""capitalist.""",FALSE,https://www.snopes.com/fact-check/google-define-parasite-capitalist/
+478,2019-10-16,Is Taco Bell Meat Contaminated with Metal Shavings?,TRUE,https://www.truthorfiction.com/is-taco-bell-meat-contaminated-with-metal-shavings/
+479,2019-10-25,"Says Chick-fil-A funds the National Christian Foundation, which “paid a preacher to go to Uganda and help their lawmakers” with a bill that would impose the death penalty for homosexuality.",FALSE,https://www.politifact.com/factchecks/2019/oct/25/facebook-posts/what-does-chick-fil-have-do-ugandas-anti-gay-bill-/
+481,2019-11-06,Did Jeff Bezos Cut Whole Foods Workers Benefits as He Bought a Second Mansion?,TRUE,https://www.truthorfiction.com/did-jeff-bezos-cut-whole-foods-workers-benefits-as-he-bought-a-second-mansion/
+484,2019-11-14,User videos taken in November 2019 showed Facebook's mobile application inadvertently opening the phone's camera in the background.,TRUE,https://www.snopes.com/fact-check/facebook-open-phones-camera/
+486,2019-11-20,Police warned that Facebook quizzes could lead to identity theft.,TRUE,https://www.snopes.com/fact-check/facebook-quiz-scams/
+487,2019-11-20,Fox News host Chris Wallace tweeted a number of insults at U.S. President Donald Trump.,FALSE,https://www.snopes.com/fact-check/chris-wallace-tweet-trump/
+488,2019-11-22,Fox News was removed from 'Armed Forces Radio' due to the network's coverage of Lt. Col. Alexander Vindman's testimony in the impeachment inquiry into U.S. President Donald Trump.,FALSE,https://www.snopes.com/fact-check/fox-news-vindman-statement/
+491,2019-12-03,An image of soldiers excited to meet U.S. President Donald Trump in Afghanistan in 2019 was actually taken at Universal Studios.,FALSE,https://www.snopes.com/fact-check/fox-staged-photo-afghanistan/
+493,2019-12-04,"A Starbucks barista in Glenpool, Oklahoma, added the word ""pig"" to a police officer's order label in November 2019.",TRUE,https://www.snopes.com/fact-check/starbucks-police-pig/
+494,2019-12-06,"'Jeff Bezos Didn’t Donate $100M LOL, He Took $100M of Amazon Stock and 'Donated' it to His Own Charity' Meme",TRUE,https://www.truthorfiction.com/jeff-bezos-didnt-donate-100m-lol-he-took-100m-of-amazon-stock-and-donated-it-to-his-own-charity-meme/
+496,2019-12-10,"Did Uber Receive 235 Reports of Rape and 5,981 Reports of Sexual Abuse?",TRUE,https://www.truthorfiction.com/did-uber-receive-235-reports-of-rape-and-5981-reports-of-sexual-abuse/
+498,2019-12-16,"A Netflix special entitled ""The First Temptation of Christ"" implied that Jesus was homosexual.",TRUE,https://www.snopes.com/fact-check/netflix-special-on-a-gay-jesus/
+499,2019-12-19,"A Starbucks manager threatened to fire employees who wished customers a ""Merry Christmas.""",FALSE,https://www.snopes.com/fact-check/starbucks-fire-merry-christmas/
+500,2020-01-13,"Fox News changed its accreditation from ""news"" to ""entertainment.""",FALSE,https://www.snopes.com/fact-check/fox-news-entertainment-switch/
+502,2020-01-24,“Twitter is banned in Iran.”,TRUE,https://www.politifact.com/factchecks/2020/jan/24/facebook-posts/yes-iran-does-ban-twitter/
+503,2020-01-27,Can You Get Coronavirus from Wish.com Products?,FALSE,https://www.truthorfiction.com/can-you-get-coronavirus-from-wish-com-products/
+504,2020-02-13,Was Amazon's First CFO Killed by One of the Company's Delivery Trucks?,TRUE,https://www.truthorfiction.com/amazon-cfo-killed-by-delivery-truck/
+507,2020-02-29,PepsiCo announced Mountain Dew will be discontinued over health concerns.,FALSE,https://www.politifact.com/factchecks/2020/feb/29/facebook-posts/no-mountain-dew-isnt-being-canceled-being-bad-you/
+508,2020-03-02,Sales of Corona beer dropped sharply in early 2020 because consumers mistakenly associated the brand name with the new coronavirus.,FALSE,https://www.snopes.com/fact-check/corona-beer-fear-coronavirus/
+509,2020-03-11,Donald Trump owned stock in Thermo-Fisher Scientific at a time when his presidential administration was advocating for a COVID-19 test that uses Thermo-Fisher equipment.,FALSE,https://www.snopes.com/fact-check/trump-profit-covid-19/
+510,2020-03-14,Costco has issued a recall for their Kirkland Signature brand of bath tissue.,FALSE,https://www.snopes.com/fact-check/costco-bath-tissue-recall/
+511,2020-03-17,Amazon announced that it was suspending all deliveries except for medical supplies during the COVID-19 pandemic.,FALSE,https://www.snopes.com/fact-check/amazon-suspending-deliveries-covid/
+513,2020-03-25,Amazon solicited donations from the public to pay sick leave to contractors and seasonal workers during the COVID-19 pandemic.,TRUE,https://www.snopes.com/fact-check/amazon-donations-sick-leave/
+515,2020-03-25,"“If you are in Las Vegas and you get a knock on your door from NV Power, 2020 Census or CVD-19 testers, do not open your door. They are robbing people at gunpoint.”",FALSE,https://www.politifact.com/factchecks/2020/mar/25/facebook-posts/beware-rumors-robbers-posing-covid-testers/
+516,2020-03-26,Says truck drivers are being turned away from fast-food restaurants during the COVID-19 pandemic.,TRUE,https://www.politifact.com/factchecks/2020/mar/26/facebook-posts/some-fast-food-chains-turn-away-truckers-drive-thr/
+517,2020-03-30,"In regards to reopening the economy during the COVID-19 pandemic, the former CEO of Wells Fargo stated, ""We’ll gradually bring those people back and see what happens. Some of them will get sick, some may even die, I don’t know.""",TRUE,https://www.snopes.com/fact-check/wells-fargo-ceo-coronavirus/
+518,2020-04-07,“The Chinese Communist Party is using Zoom as a way to spy on our citizens.”,FALSE,https://www.politifact.com/factchecks/2020/apr/07/charlie-kirk/china-spying-you-through-zoom-charlie-kirk-oversta/
+519,2020-04-10,Bill Gates is being sued by India over the deaths of girls resulting from vaccinations.,FALSE,https://www.snopes.com/fact-check/bill-gates-india-sued/
+520,2020-04-20,"Microsoft owns patent ""666,"" which involves inserting microchips into people to mine their activity for cryptocurrency purposes.",FALSE,https://www.snopes.com/fact-check/microsoft-own-patent-666/
+521,2020-04-22,"Bill Gates — along with a coalition dubbed ""ID 2020"" — seeks to ""microchip"" the world population using a COVID-19 vaccine.",FALSE,https://www.snopes.com/fact-check/bill-gates-id2020/
+522,2020-04-28,"CNN removed a ""Larry King Live"" episode featuring Tara Reade's mother from the Google Play service.",FALSE,https://www.snopes.com/fact-check/cnn-larry-king-live-tara-reade/
+523,2020-05-01,"Bill Gates is quoted in the February 1997 issue of George magazine as saying an ""over-populated planet"" would be ""choked to extinction by a lung-attacking virus.""",FALSE,https://www.snopes.com/fact-check/bill-gates-george-story-quote/
+524,2020-05-06,"A photograph shows a genuine crop circle resembling a logo for Microsoft Windows and the ""crown"" shape associated with coronaviruses.",FALSE,https://www.snopes.com/fact-check/microsoft-crop-circle/
+525,2020-05-07,"The official Costco Facebook page sarcastically told ""Sharon"" that her opposition to wearing a mask in its stores would someday be the subject of a documentary.",FALSE,https://www.snopes.com/fact-check/costco-response-facebook/
+527,2020-05-18,The government of Italy is calling for the arrest of Bill Gates.,FALSE,https://www.snopes.com/fact-check/italy-bill-gates-arrest/
+528,2020-05-19,Was Kroger Demanding that Employees Return Emergency Pay?,TRUE,https://www.truthorfiction.com/kroger-employees-return-hero-pay/
+529,2020-05-21,A video shows Microsoft Co-Founder Bill Gates briefing the CIA in 2005 about a mind-altering vaccine.,FALSE,https://www.snopes.com/fact-check/bill-gates-brief-cia-in-2005/
+530,2020-05-22,"Facebook will soon begin charging users per message unless they forward a text to 10 contacts to prove they are ""avid"" users.",FALSE,https://www.snopes.com/fact-check/is-facebook-charging-a-user-fee/
+531,2020-05-27,“Twitter is completely stifling FREE SPEECH” by adding a fact-check label to Trump’s tweet.,FALSE,https://www.politifact.com/factchecks/2020/may/27/donald-trump/trumps-pants-fire-claim-twitter-completely-stiflin/
+532,2020-05-29,"Twitter added a warning label to and hid U.S. President Donald Trump's tweet about the Minneapolis protests against police brutality, saying it violated the platform's rules against ""glorifying violence.""",TRUE,https://www.snopes.com/fact-check/twitter-warning-trumps-tweet/
+533,2020-05-31,A photograph shows a McDonald's set afire during protests over George Floyd's death.,FALSE,https://www.snopes.com/fact-check/mcdonalds-burned-floyd-protests/
+534,2020-06-02,"Nickelodeon, the children's network, went off air for eight minutes and 46 seconds to protest police brutality.",TRUE,https://www.snopes.com/fact-check/nickelodeon-off-air-protest/
+536,2020-06-05,"The CEO of Wendy's donated about $400,000 to President Trump's re-election campaign.",FALSE,https://www.snopes.com/fact-check/wendys-donate-trumps-reelection/
+537,2020-06-07,A graphic shows a Fox News chart correlating the stock market’s performance with the aftermath of the beating and deaths of black men.,TRUE,https://www.snopes.com/fact-check/fox-news-stock-death/
+538,2020-06-15,"A Walmart store played audio supporting the Black Lives Matter movement and acknowledging the existence of ""white privilege.""",FALSE,https://www.snopes.com/fact-check/walmart-audio-blm/
+539,2020-06-16,“The owner of Taco Bell said them animals need to be shot (black ppl)!”,FALSE,https://www.politifact.com/factchecks/2020/jun/16/facebook-posts/ex-employee-taco-bell-not-owner-made-threatening-c/
+540,2020-06-24,"Facebook said that a message posted by the user ""Adam Butsch"" calling for the genocide of white people didn't violate its community standards.",FALSE,https://www.snopes.com/fact-check/adam-butsch-gallows-post-facebook/
+541,2020-06-26,“Chick-fil-A now open Sunday (Blacks only).”,FALSE,https://www.politifact.com/factchecks/2020/jun/26/viral-image/no-chick-fil-isnt-just-opening-its-restaurants-sun/
+542,2020-07-07,Facebook has a policy against users' posting the text of the Lord's Prayer.,FALSE,https://www.snopes.com/fact-check/facebook-lords-prayer/
+543,2020-07-10,Ford Motor Co. has donated millions of dollars to groups and initiatives that support defunding or abolishing police forces.,FALSE,https://www.snopes.com/fact-check/ford-motor-company-defund-police/
+544,2020-07-13,"In a July 2020 press conference, Goya Foods CEO Robert Unanue said, ""We are all truly blessed"" to have a leader like Donald Trump, leading to online calls for a boycott of the company’s products.",TRUE,https://www.snopes.com/fact-check/goya-ceo-praise-trump/
+545,2020-07-14,Facebook allowed a pro-pedophilia ad to run on their social media network.,FALSE,https://www.snopes.com/fact-check/facebook-ted-ad/
+546,2020-07-16,"Starbucks has supported or promoted the campaign known by shorthand as ""defund the police.""",FALSE,https://www.snopes.com/fact-check/starbucks-defund-police/
+547,2020-07-20,A McDonald's sign requiring that all customers provide their names and phone numbers for collection is real.,TRUE,https://www.snopes.com/fact-check/mcdonalds-covid-sign/
+548,2020-07-23,Bank of America just pledged $1 billion dollars to Black Lives Matter.,FALSE,https://www.politifact.com/factchecks/2020/jul/23/facebook-posts/no-bank-america-didnt-pledge-donate-1-billion-blac/
+549,2020-07-23,Twitter has banned users from displaying the Star of David in their profile pictures.,FALSE,https://www.snopes.com/fact-check/twitter-star-of-david/
+550,2020-07-24,A Kroger receipt shows the grocery chain is adding a charge to customer transactions in order to raise funds for Black Lives Matter.,FALSE,https://www.snopes.com/fact-check/kroger-blm-charge-receipt/
+551,2020-07-24,Kroger stores are charging a “BLM charge.”,FALSE,https://www.politifact.com/factchecks/2020/jul/24/viral-image/kroger-stores-arent-taxing-customers-blm-charge/
+552,2020-07-27,"Target canceled its annual ""Heroes & Helpers"" program that pairs children with local police officers for holiday shopping trips.",FALSE,https://www.snopes.com/fact-check/target-shop-with-a-cop/
+554,2020-07-28,“McDonald’s (makes) you all sign noncompete contracts that you cannot go across town to try to get a job at Burger King.”,FALSE,https://www.politifact.com/factchecks/2020/jul/28/joe-biden/biden-wrong-mcdonalds-workers-cant-jump-competing-/
+555,2020-08-01,"Viral text accurately outlines how biotechnology company Moderna is linked to Dr. Anthony Fauci, Bill Gates, George Soros, and Jeffrey Epstein.",FALSE,https://www.snopes.com/fact-check/moderna-conspiracy/
+556,2020-08-10,Photos from the movie “Lilo & Stitch” support child sex-trafficking conspiracy theories.,FALSE,https://www.politifact.com/factchecks/2020/aug/10/viral-image/disney-movie-not-nodding-pizzagate/
+558,2020-08-21,"In August 2020, Netflix released a film poster that portrayed young girls in what many viewers perceived as a sexualized manner.",TRUE,https://www.snopes.com/fact-check/netflix-cuties-poster/
+559,2020-08-24,"In 2020, PepsiCo gave $100 million to entities or projects associated with the Black Lives Matter movement.",FALSE,https://www.snopes.com/fact-check/pepsi-donates-black-lives-matter/
+560,2020-08-25,Victoria's Secret puts radio-frequency identification tags (RFID) chips in its bras so that it can track customers.,FALSE,https://www.snopes.com/fact-check/victoria-secret-tracking-device/
+563,2020-09-11,Is Facebook Offering to Pay Conservatives to Delete Their Accounts?,FALSE,https://www.truthorfiction.com/facebook-cash-for-conservatives-deactivate/
+564,2020-09-12,"Kroger banned its employees from wearing American flag masks, but allowed them to wear BLM masks.",FALSE,https://www.snopes.com/fact-check/kroger-blm-masks-flag-masks/
+565,2020-09-14,Netflix CEO Reed Hastings was arrested on suspicion of possessing child pornography.,FALSE,https://www.snopes.com/fact-check/netflix-ceo-child-porn-arrest/
+568,2020-09-17,McDonald's removed American flags from its restaurants nationwide in order to support antifa and the Black Lives Matter movement.,FALSE,https://www.snopes.com/fact-check/mcdonalds-remove-american-flags/
+572,2020-09-29,“Don’t buy the new Pepsi can coming out with pics of the Empire State building and the Pledge of Allegiance on them. Pepsi left out 2 little words in the pledge ‘Under God.’”,FALSE,https://www.politifact.com/factchecks/2020/sep/29/facebook-posts/no-pepsi-didnt-omit-under-god-pledge-allegiance-ca/
+574,2020-10-07,Was Netflix Indicted by a Texas Grand Jury over 'Cuties' Controversy?,FALSE,https://www.truthorfiction.com/was-netflix-indicted-by-a-texas-grand-jury-over-cuties-controversy/
+575,2020-10-09,Twitter removed this tweet from Donald Trump: “My blood IS the vaccine!!!!!”,FALSE,https://www.politifact.com/factchecks/2020/oct/09/viral-image/no-trump-didnt-tweet-his-blood-vaccine/
+577,2020-10-30,The Cheesecake Factory is closing all of its restaurants for good.,FALSE,https://www.snopes.com/fact-check/cheesecake-factory-closing-rumor/
+578,2020-10-30,Says YouTube removed Tucker Carlson’s interview with Tony Bobulinski.,FALSE,https://www.politifact.com/factchecks/2020/oct/30/facebook-posts/no-youtube-didnt-remove-tucker-carlsons-interview-/
+580,2020-11-07,"Following the 2020 general election, entering “loser” in the people search function on Twitter returned the personal account of U.S. President Donald Trump.",TRUE,https://www.snopes.com/fact-check/trump-twitter-search-loser/
+581,2020-11-11,"Amazon recalled more than 350,000 Ring video doorbells sold in the U.S. and Canada because they can catch fire when rung.",TRUE,https://www.snopes.com/fact-check/amazon-recall-ring-doorbells/
+584,2020-11-15,Raising Cane's Chicken Fingers filed for bankruptcy.,FALSE,https://www.snopes.com/fact-check/raising-canes-chicken-bankruptcy/
+585,2020-11-30,Drinking a 20-ounce Caramel Macchiato from Starbucks “stops” your metabolism.,FALSE,https://www.snopes.com/fact-check/starbucks-drink-stop-metabolism/
+586,2020-12-01,Did Candace Owens Win a Huge Lawsuit Against Facebook Fact-Checkers?,FALSE,https://www.truthorfiction.com/did-candace-owens-win-a-huge-lawsuit-against-facebook-fact-checkers/
+587,2020-12-03,A participant in a clinical trial of the Pfizer/BioNTech COVID-19 vaccine developed a painful skin reaction on her foot as a result of taking that vaccine.,FALSE,https://www.snopes.com/fact-check/pfizer-huge-bleeding-foot-sore/
+589,2020-12-07,A TikTok video shows someone preparing refried beans at a Taco Bell restaurant.,TRUE,https://www.snopes.com/fact-check/taco-bell-refried-beans/
+590,2020-12-08,"TikTok videos show someone preparing frozen soup, chicken, and mac and cheese served at Panera Bread.",TRUE,https://www.snopes.com/fact-check/panera-bread-frozen/
+591,2020-12-09,NFL star Tom Brady's company received a nearly $1 million loan from the Paycheck Protection Program (PPP) during the COVID-19 pandemic.,TRUE,https://www.snopes.com/fact-check/tom-brady-ppp/
+594,2020-12-10,A locked iPhone can be unlocked with a secret code in Apple's Calculator app.,FALSE,https://www.snopes.com/fact-check/unlock-iphone-tiktok-video/
+595,2020-12-11,The restaurant chain Olive Garden is going out of business and closing down in 2020.,FALSE,https://www.snopes.com/fact-check/olive-garden-closing/
+597,2020-12-14,A TikTok video depicted a McDonald's employee cooking and storing the McRib menu item.,TRUE,https://www.snopes.com/fact-check/mcrib-tiktok-mcdonalds/
+599,2020-12-17,Employees and customers at a Chipotle Mexican Grill restaurant mysteriously vanished with no explanation as to what happened.,FALSE,https://www.snopes.com/fact-check/empty-chipotle-employees/
+600,2020-12-17,"U.S. Attorney General Bill Barr was appointed to serve on the board of a company that owns, operates, or is in some way related to Dominion Voting Systems.",FALSE,https://www.snopes.com/fact-check/bill-barr-dominion/
+601,2020-12-17,TikTok videos depicted a McDonald's employee preparing the Big Breakfast and Sausage Burrito menu items.,TRUE,https://www.snopes.com/fact-check/mcdonalds-breakfast-exposed/
+602,2020-12-18,Bing.com confirmed that China was planning to invade the United States.,FALSE,https://www.snopes.com/fact-check/china-invade-usa-bing/
+603,2020-12-18,“21% of people are having serious adverse events from (the Moderna) vaccine.”,FALSE,https://www.politifact.com/factchecks/2020/dec/18/blog-posting/video-shared-facebook-inflates-risk-moderna-vaccin/
+604,2020-12-19,Walmart employees were caught hiding PS5s to keep the video game consoles for themselves.,FALSE,https://www.snopes.com/fact-check/walmart-employees-hiding-ps5/
+605,2020-12-19,A nurse in Alabama died after receiving a vaccination for the COVID-19 coronavirus disease in December 2020.,FALSE,https://www.snopes.com/fact-check/alabama-nurse-covid/
+606,2020-12-20,Tennessee nurse Tiffany Dover passed out because of the Pfizer COVID-19 vaccine.,FALSE,https://www.snopes.com/fact-check/nurse-passes-out/
+607,2020-12-21,"While preparing food and beverages, multiple Starbucks employees wear headsets and listen to customers making drive-thru orders.",TRUE,https://www.snopes.com/fact-check/starbucks-drive-thru-secrets/
+608,2020-12-22,"Brazilian President Jair Bolsonaro said, “In the Pfizer contract it's very clear: 'we're not responsible for any side effects.' If you turn into a crocodile, it's your problem.”",TRUE,https://www.snopes.com/fact-check/bolsonaro-covid-vaccine-crocodiles/
+609,2020-12-24,Taco Bell is going out of business in 2020.,FALSE,https://www.snopes.com/fact-check/taco-bell-closing-2020/
+611,2020-12-28,"Some Hampton Bay ceiling fans sold exclusively by Home Depot were recalled by King of Fans, Inc. after consumers reported that the fan blades had detached while in operation.",TRUE,https://www.snopes.com/fact-check/home-depot-recalled-ceiling-fans/
+612,2020-12-29,Ruby Tuesday is going out of business in 2020.,FALSE,https://www.snopes.com/fact-check/ruby-tuesday-closing/
+613,2020-12-29,A business in New York that printed ballots for the 2020 election burned to the ground.,FALSE,https://www.snopes.com/fact-check/city-blue-imaging-ballots/
+614,2020-12-30,"Pfizer vaccine ""page 132"" warns not to have unprotected sex for 28 days after the second dose of the COVID-19 vaccine because ""genetic manipulation"" may cause birth defects.",FALSE,https://www.snopes.com/fact-check/covid-vaccine-unprotected-sex/
+615,2020-12-30,Shipping and technology company Amazon sprays its boxes with chemicals that have been shown to cause chemical burns in some pets.,FALSE,https://www.snopes.com/fact-check/amazon-spray-boxes-chemicals/
+617,2021-01-06,"Apple disabled directions to Washington, D.C., in preparation for Jan. 6 protests against the certification of the 2020 presidential election.",FALSE,https://www.snopes.com/fact-check/apple-blocked-directions-capitol/
+618,2021-01-07,Did Chuck E Cheese Issue a Statement on the Capitol Riots?,FALSE,https://www.truthorfiction.com/did-chuck-e-cheese-issue-a-statement-on-the-capitol-riots/
+619,2021-01-08,Olive Garden announced that it would revoke Fox News personality Sean Hannity's pasta pass.,FALSE,https://www.snopes.com/fact-check/olive-garden-capitol-riot-hannity/
+620,2021-01-09,Twitter banned the use of the hashtag #1984 in January 2021.,FALSE,https://www.snopes.com/fact-check/twitter-censor-1984-orwell/
+621,2021-01-11,Apple's software update shut off the emergency alert system on iPhones so U.S. President Donald Trump can't text his supporters.,FALSE,https://www.snopes.com/fact-check/apple-emergency-broadcast-system/
+622,2021-01-16,At least four buyers on eBay paid thousands of dollars for empty PlayStation 5 boxes.,FALSE,https://www.snopes.com/fact-check/empty-ps5-boxes-ebay/
+623,2021-01-17,A study found that an iPhone 12 can disable a cardiac rhythm management device.,TRUE,https://www.snopes.com/fact-check/iphone-12-pacemakers/
+624,2021-01-18,"'Amazon Banned Parler, But Allowed People to Buy This Shirt from Their Website.'",TRUE,https://www.truthorfiction.com/amazon-banned-parler-but-allowed-people-to-buy-this-shirt-from-their-website/
+625,2021-01-20,"MyPillow offered discounts on its products if buyers used codes like “QAnon,” “Q,” and “Storm” during checkout on their website.",TRUE,https://www.snopes.com/fact-check/mypillow-discount-codes-qanon/
+626,2021-01-21,"Instagram flagged a reposted tweet from Bernice King about her father, the Rev. Martin Luther King Jr., on Jan. 18, 2021, which is MLK Day, for misinformation pertaining to the COVID-19 vaccine.",TRUE,https://www.snopes.com/fact-check/bernice-king-mlk-day-instagram/
+629,2021-02-04,KFC's main Twitter account honored Black History Month using an image of fried chicken casting a shadow in the shape of a Black power fist.,FALSE,https://www.snopes.com/fact-check/kfc-black-history/
+630,2021-02-04,"McDonald's has ""permanently banned"" the ""McFish"" sandwich from their U.S. menus.",FALSE,https://www.snopes.com/fact-check/mcdonalds-banned-mcfish/
+631,2021-02-05,"Netflix canceled ""Cobra Kai"" after season 3 was released, effective immediately.",FALSE,https://www.snopes.com/fact-check/cobra-kai-canceled-netflix/
+632,2021-02-06,"An image showed former U.S. President Donald Trump canceled his Costco membership in a letter dated Feb. 4, 2021.",FALSE,https://www.snopes.com/fact-check/trump-quit-costco-letter/
+633,2021-02-09,"The website Learnitwise revealed ""the truth"" about Costco's Kirkland meat products.",FALSE,https://www.snopes.com/fact-check/truth-costco-kirkland-meat/
+634,2021-02-10,Costco closed stores across the U.S. in February 2021.,FALSE,https://www.snopes.com/fact-check/costco-closing-stores/
+635,2021-02-10,"Says Gorilla Glue tweeted, “Do not use our products on your f—— hair.”",FALSE,https://www.politifact.com/factchecks/2021/feb/10/viral-image/no-gorilla-glue-did-not-tweet-about-woman-who-used/
+636,2021-02-11,"Zoom allows hosts of meetings, such as educators, to hear participants whose microphones are turned off.",FALSE,https://www.snopes.com/fact-check/zoom-teachers-mute/
+637,2021-02-15,Says Nabisco is closing plants in Georgia and New Jersey and “moving to Mexico” because of Biden’s election.,FALSE,https://www.politifact.com/factchecks/2021/feb/15/facebook-posts/nabisco-plant-closures-arent-linked-biden-win-wont/
+638,2021-02-20,China owns the animation studio DreamWorks.,FALSE,https://www.snopes.com/fact-check/china-own-dreamworks/
+639,2021-02-24,"In February 2021, Coca-Cola launched a new can design featuring the phrase ""Try to be less white.""",FALSE,https://www.snopes.com/fact-check/coca-cola-try-to-be-less-white/
+641,2021-02-26,"The official Twitter account for Oreo cookies tweeted, ""Eat the rich with a side of Oreos.""",FALSE,https://www.snopes.com/fact-check/oreos-fake-tweet/
+642,2021-02-28,"Walmart is closing ""every store"" this year.",FALSE,https://www.snopes.com/fact-check/walmart-closing-every-store/
+643,2021-03-02,"Under the leadership of U.S. Secretary of Defense Lloyd Austin in 2021, the department approved military contracts for a company Austin contemporaneously owned stocks in.",FALSE,https://www.snopes.com/fact-check/austin-285m-contracts/
+644,2021-03-02,Amazon issued an update to a logo released in early 2021 after social media users compared the design to Adolf Hitler's mustache.,TRUE,https://www.snopes.com/fact-check/amazon-logo-hitlers-mustache/
+645,2021-03-02,“Instagram has been limiting our posts so that no more than 7% of our friends see our posts.”,FALSE,https://www.politifact.com/factchecks/2021/mar/02/viral-image/no-instagram-isnt-limiting-your-posts/
+646,2021-03-05,"The Israeli Ministry of Health said that the COVID-19 vaccine developed by Pfizer has ""killed 40 times more elderly"" people than the virus itself.",FALSE,https://www.snopes.com/fact-check/pfizer-vaccine-israel/
+647,2021-03-05,"A promotional poster for the Netflix children's show ""Word Party,"" which appeared to some viewers as ""N Word Party,"" was authentic.",TRUE,https://www.snopes.com/fact-check/netflix-n-word-party/
+648,2021-03-05,"Tesla CEO Elon Musk died in a car battery explosion on March 5, 2021.",FALSE,https://www.snopes.com/fact-check/elon-musk-death-hoax/
+649,2021-03-09,"Has Disney Canceled 'Dumbo,' 'Peter Pan,' and 'The Aristocats?'",FALSE,https://www.truthorfiction.com/has-disney-canceled-dumbo-peter-pan-and-the-aristocats/
+650,2021-03-11,Johnson & Johnson's COVID-19 vaccine contains aborted fetal cells.,FALSE,https://www.snopes.com/fact-check/covid-vaccine-aborted-fetal-cells/
+651,2021-03-19,A photograph showed chicken products distributed by Maple Leaf Foods and sold in Walmart stores that had red marks indicative of poultry lice infestation.,FALSE,https://www.snopes.com/fact-check/chicken-lice-sores-walmart/
+652,2021-03-20,Netflix's “The Umbrella Academy” was not renewed for a third season.,FALSE,https://www.snopes.com/fact-check/netflix-umbrella-academy-canceled/
+653,2021-03-22,Costco discontinued Kirkland Signature shampoo and conditioner products.,FALSE,https://www.snopes.com/fact-check/costco-kirkland-shampoo/
+654,2021-03-25,"“80% of people taking the Moderna vaccine had significant side effects, via Bill Gates.”",FALSE,https://www.politifact.com/factchecks/2021/mar/25/facebook-posts/no-gates-didnt-say-80-getting-moderna-vaccine-had-/
+657,2021-03-28,"The founder of Costco told a CEO who wanted to raise the prices on Costco's hot dogs: ""If you raise the effing hot dog, I will kill you. Figure it out.""",TRUE,https://www.snopes.com/fact-check/costco-founder-kill-hotdogs/
+658,2021-03-30,"Nickelodeon pulled two episodes, “Mid-Life Crustacean” and “Kwarantined Krab,” from online platforms like Paramount+ and Amazon Prime and stopped airing them because they had storylines that were deemed problematic for 2021 audiences.",TRUE,https://www.snopes.com/fact-check/spongebob-squarepants-episodes-removed/
+659,2021-03-30,"Ford Motor Company is moving 17,000 jobs from Ohio to Mexico.",FALSE,https://www.snopes.com/fact-check/ford-jobs-ohio-mexico/
+660,2021-03-30,"In late March 2021, fashion company Guess, Inc. discontinued sales of one of its bags after the company was accused by many on the internet of ripping off the Telfar bag’s look.",TRUE,https://www.snopes.com/fact-check/guess-bag-sales-rip-off-telfar/
+661,2021-04-01,Tucker Carlson's family owns Swanson food products.,FALSE,https://www.snopes.com/fact-check/tucker-carlson-owns-swanson/
+662,2021-04-04,Salmon burgers sold at some Costco stores were recalled in March 2021 because they “may contain small pieces of metal.”,TRUE,https://www.snopes.com/fact-check/salmon-burger-recall/
+664,2021-04-07,More than half a billion Facebook users had some personal information leaked onto a hacker forum in April 2021.,TRUE,https://www.snopes.com/fact-check/facebook-data-breach/
+665,2021-04-07,Pfizer CEO Albert Bourla refused to take the Pfizer-BioNTech COVID-19 vaccine.,FALSE,https://www.snopes.com/fact-check/pfizer-ceo-covid19-vaccine/
+666,2021-04-15,Are Birth Control Pills 1000 Times More Likely To Cause Blood Clots Than The J&J Vaccine?,FALSE,https://www.truthorfiction.com/are-birth-control-pills-1000-times-more-likely-to-cause-blood-clots-than-the-jj-vaccine/
+667,2021-04-15,"In April 2021, Mike Lindell said his forthcoming social network Frank would not allow users to take ""God's name in vain.""",TRUE,https://www.snopes.com/fact-check/mypillow-mike-lindell-frank-god/
+668,2021-04-19,"In March 2021, staff at a Walgreens pharmacy in Monroe, North Carolina, inadvertently injected some individuals with saline instead of a COVID-19 vaccine.",TRUE,https://www.snopes.com/fact-check/walgreens-saline-covid-vaccine/
+669,2021-04-19,Hobby Lobby’s CEO wrote a letter saying the company’s stores may close.,FALSE,https://www.politifact.com/factchecks/2021/apr/19/facebook-posts/no-hobby-lobbys-ceo-didnt-say-stores-are-closing/
+670,2021-04-19,“Foot Locker donated 200 million dollars to BLM.”,FALSE,https://www.politifact.com/factchecks/2021/apr/19/facebook-posts/foot-locker-did-not-donate-200-million-black-lives/
+671,2021-04-22,"In April 2021, the New Jersey company announced that certain batches of vitafusion supplement gummies had been recalled as a precaution.",TRUE,https://www.snopes.com/fact-check/recall-church-vitamin-gummies/
+672,2021-04-26,"A scientific study ""confirmed"" that the Pfizer vaccine causes neurological damage.",FALSE,https://www.snopes.com/fact-check/pfizer-neurological-damage/
+673,2021-04-27,"Fox News owner Rupert Murdoch said, ""I started Fox News to get rich ... we are not journalists. We are entertainers. We are here for ratings and advertising revenue.""",FALSE,https://www.snopes.com/fact-check/rupert-murdoch-fox-news-ratings/
+674,2021-04-28,"Relevant authorities in England or the United Kingdom had ""banned Fox News"" as of April 2021, on the grounds that it was right-wing propaganda.",FALSE,https://www.snopes.com/fact-check/england-banned-fox-news/
+675,2021-05-05,Did Dollar General Workers Quit and Call for a General Strike?,TRUE,https://www.truthorfiction.com/dollar-general-maine/
+677,2021-05-07,"In some instances, sending money via Twitter’s new ""Tip Jar"" feature would reveal to the recipient the sender’s PayPal-affiliated, snail-mail address.",TRUE,https://www.snopes.com/fact-check/paypal-twitter-jar-address/
+678,2021-05-11,"Internet activists tried to ""cancel"" Snow White because the Disney film ""Snow White and the Seven Dwarfs"" and the Disneyland ride based on it features a non-consensual kiss.",FALSE,https://www.snopes.com/fact-check/snow-white-canceled/
+680,2021-05-17,Actor Ricky Schroder filmed himself confronting a Costco employee in California about the store's mask rules.,TRUE,https://www.snopes.com/fact-check/ricky-schroder-costco/
+682,2021-05-21,"The Moderna vaccine contains an ingredient that is “for research use only, not meant for human or veterinary use.”",FALSE,https://www.politifact.com/factchecks/2021/may/21/instagram-posts/no-moderna-vaccine-does-not-contain-ingredient-s-r/
+683,2021-05-24,"Says Chelsea Clinton tweeted, “The more I hear about Bill Gates behavior the more ashamed for him I feel. What kind of man pursues a physical relationship with an underling and has relations with her in their office???”",FALSE,https://www.politifact.com/factchecks/2021/may/24/viral-image/no-chelsea-clinton-didnt-tweet-about-bill-gates/
