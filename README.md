@@ -30,11 +30,7 @@ This repository contains the code and datasets for our paper on evidence-grounde
 - **FinFact-240** is a balanced subset of the public [Fin-Fact](https://github.com/IIT-DM/Fin-Fact) dataset.
 - **Corporate news** contains claims about companies with TRUE and FALSE labels and a source link.
 
-## Evidence Collection
 
-- Knowledge base pages for FinPoli and FinFact-240 were found with Google. Those for corporate news were found with AI-based web search tools. Additional web queries used Google for all three datasets.
-- The search step skips PolitiFact, Snopes, and FactCheck.org, but some evidence used for FinPoli still contained fact-checking content from other pages.
-- The collected evidence files are not included in this repository.
 
 ## Framework
 
@@ -84,4 +80,4 @@ If you use this code or data, please cite:
 
 > Rashid, M., Hong, L., Hossain, T., Wang, N., Hossain, K. S. M. T., Ye, G., & Ryan, S. (2026).
 > Fin-Debate: A multi-agent LLM framework for automated fact-checking in the financial domain.
-> *Information Processing & Management*. Forthcoming.
+> *Information Processing & Management*. Under Review.
